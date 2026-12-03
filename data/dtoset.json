@@ -1,0 +1,3568 @@
+{
+ "set": "Deep Time Orientation Set · DTOS I",
+ "updated": "2026-12-02",
+ "pieces": [
+  {
+   "id": "LENS",
+   "name": "LENS",
+   "role": "The eyes",
+   "status": "Form decided"
+  },
+  {
+   "id": "PLEXUS",
+   "name": "PLEXUS",
+   "role": "The ears and the head",
+   "status": "Design proposal"
+  },
+  {
+   "id": "DERM",
+   "name": "DERM",
+   "role": "The skin",
+   "status": "Design proposal"
+  },
+  {
+   "id": "IPSE",
+   "name": "IPSE",
+   "role": "The hand and the voice",
+   "status": "Design proposal"
+  },
+  {
+   "id": "RATIO",
+   "name": "RATIO",
+   "role": "How the data come together",
+   "status": "Design proposal"
+  },
+  {
+   "id": "case",
+   "name": "Case",
+   "role": "How the set is kept and opened",
+   "status": "Design proposal"
+  }
+ ],
+ "papers": [
+  {
+   "key": "Acu14",
+   "title": "Reduction of Patient Anxiety in PET/CT Imaging by Improving Communication",
+   "year": 2014,
+   "id": "10.2967/jnmt.114.139915",
+   "link": "https://doi.org/10.2967/jnmt.114.139915",
+   "doi": "10.2967/jnmt.114.139915",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ahm20g",
+   "title": "Tangible Privacy",
+   "year": 2020,
+   "id": "10.1145/3415187",
+   "link": "https://doi.org/10.1145/3415187",
+   "doi": "10.1145/3415187",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ahm22f",
+   "title": "Tangible Privacy for Smart Voice Assistants",
+   "year": 2022,
+   "id": "10.1145/3555089",
+   "link": "https://doi.org/10.1145/3555089",
+   "doi": "10.1145/3555089",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Aki21b",
+   "title": "Maximizing Wireless Power Transfer to Intraocular Implants Under Unconstrained Eye Movements",
+   "year": 2021,
+   "id": "10.1109/NER49283.2021.9441436",
+   "link": "https://doi.org/10.1109/NER49283.2021.9441436",
+   "doi": "10.1109/NER49283.2021.9441436",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Ala21g",
+   "title": "Determining the spectral transmittance of photochromic contact lenses.",
+   "year": 2021,
+   "id": "10.1016/j.clae.2021.01.001",
+   "link": "https://doi.org/10.1016/j.clae.2021.01.001",
+   "doi": "10.1016/j.clae.2021.01.001",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Anu18",
+   "title": "Dry Electrode Optimization for Wrist-based Electrodermal Activity Monitoring",
+   "year": 2018,
+   "id": "10.1109/MeMeA.2018.8438595",
+   "link": "https://doi.org/10.1109/MeMeA.2018.8438595",
+   "doi": "10.1109/MeMeA.2018.8438595",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Ari15c",
+   "title": "Wearable telescopic contact lens.",
+   "year": 2015,
+   "id": "10.1364/AO.54.007195",
+   "link": "https://doi.org/10.1364/AO.54.007195",
+   "doi": "10.1364/AO.54.007195",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Aus25b",
+   "title": "Sound Localization with Hearables in Transparency Mode",
+   "year": 2025,
+   "id": "10.3390/audiolres15030048",
+   "link": "https://doi.org/10.3390/audiolres15030048",
+   "doi": "10.3390/audiolres15030048",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Bae24c",
+   "title": "Characterization and modeling of the internal vibrations of a balanced armature receiver",
+   "year": 2024,
+   "id": "10.1051/aacus/2024004",
+   "link": "https://doi.org/10.1051/aacus/2024004",
+   "doi": "10.1051/aacus/2024004",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Bar17al",
+   "title": "Influence of surface texturing on scratch/mar visibility for polymeric materials: a review",
+   "year": 2017,
+   "id": "10.1007/s10853-016-0423-5",
+   "link": "https://doi.org/10.1007/s10853-016-0423-5",
+   "doi": "10.1007/s10853-016-0423-5",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Bar18ap",
+   "title": "Influence of Relative Humidity on Electrodermal Levels and Responses",
+   "year": 2018,
+   "id": "10.1159/000492275",
+   "link": "https://doi.org/10.1159/000492275",
+   "doi": "10.1159/000492275",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Bar26c",
+   "title": "Electrodermal activity measurements: a review of artifacts",
+   "year": 2026,
+   "id": "10.1088/1361-6579/ae7bae",
+   "link": "https://doi.org/10.1088/1361-6579/ae7bae",
+   "doi": "10.1088/1361-6579/ae7bae",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Beh05",
+   "title": "Practical Considerations of Ethical Issues in VR Research",
+   "year": 2005,
+   "id": "10.1162/105474605775196535",
+   "link": "https://doi.org/10.1162/105474605775196535",
+   "doi": "10.1162/105474605775196535",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ben20q",
+   "title": "Investigating sources of inaccuracy in wearable optical heart rate sensors",
+   "year": 2020,
+   "id": "10.1038/s41746-020-0226-6",
+   "link": "https://doi.org/10.1038/s41746-020-0226-6",
+   "doi": "10.1038/s41746-020-0226-6",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Ben22k",
+   "title": "Designing Reflective Derived Metrics for Fitness Trackers",
+   "year": 2022,
+   "id": "10.1145/3569475",
+   "link": "https://doi.org/10.1145/3569475",
+   "doi": "10.1145/3569475",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Ber17t",
+   "title": "Using speech to search: built-in and ambient speech search",
+   "year": 2017,
+   "id": "https://www.semanticscholar.org/paper/74c95dbad74311b6479d355078d24878c6ca135e",
+   "link": "https://www.semanticscholar.org/paper/74c95dbad74311b6479d355078d24878c6ca135e",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ber25ag",
+   "title": "Why we should stress about stress scores",
+   "year": 2025,
+   "id": "10.1093/iwc/iwaf036",
+   "link": "https://doi.org/10.1093/iwc/iwaf036",
+   "doi": "10.1093/iwc/iwaf036",
+   "read_as": "abstract only",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "BIDS",
+   "title": "Brain Imaging Data Structure · Events",
+   "year": null,
+   "id": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/events.html",
+   "link": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/events.html",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Bot18c",
+   "title": "Compression resistance of small paperboard packaging shapes",
+   "year": 2018,
+   "id": "10.24867/GRID-2018-P29",
+   "link": "https://doi.org/10.24867/GRID-2018-P29",
+   "doi": "10.24867/GRID-2018-P29",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Bra67b",
+   "title": "Tactual Coding of Cylindrical Knobs",
+   "year": 1967,
+   "id": "10.1177/001872086700900513",
+   "link": "https://doi.org/10.1177/001872086700900513",
+   "doi": "10.1177/001872086700900513",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Bur09e",
+   "title": "Reducing control selection errors",
+   "year": 2009,
+   "id": "https://www.semanticscholar.org/paper/e41c0c2ca726892d0632858401112c309332be76",
+   "link": "https://www.semanticscholar.org/paper/e41c0c2ca726892d0632858401112c309332be76",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Bur16p",
+   "title": "Let's Spend Some Time Together: Exploring the Out-of-Box Experience of Technology for Older Adults",
+   "year": 2016,
+   "id": "10.4018/IJMHCI.2016040104",
+   "link": "https://doi.org/10.4018/IJMHCI.2016040104",
+   "doi": "10.4018/IJMHCI.2016040104",
+   "read_as": "full text",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Cac90",
+   "title": "Inferring psychological significance from physiological signals",
+   "year": 1990,
+   "id": "10.1037/0003-066X.45.1.16",
+   "link": "https://doi.org/10.1037/0003-066X.45.1.16",
+   "doi": "10.1037/0003-066X.45.1.16",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Cao26ak",
+   "title": "Quantifying Latencies: human-agent interactions in virtual reality",
+   "year": 2026,
+   "id": "10.1145/3772318.3790947",
+   "link": "https://doi.org/10.1145/3772318.3790947",
+   "doi": "10.1145/3772318.3790947",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Car24ai",
+   "title": "Developing Requirements for a Standardized System to Return Individual Research Results Back to Study Participants",
+   "year": 2024,
+   "id": "10.2196/65606",
+   "link": "https://doi.org/10.2196/65606",
+   "doi": "10.2196/65606",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Cha13z",
+   "title": "A Link Loss Model for the On-Body Propagation Channel for Binaural Hearing Aids",
+   "year": 2013,
+   "id": "10.1109/TAP.2013.2283270",
+   "link": "https://doi.org/10.1109/TAP.2013.2283270",
+   "doi": "10.1109/TAP.2013.2283270",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Cha18ad",
+   "title": "PowerCut and Obfuscator: privacy-preserving interventions for smart speakers, 2018 (preprint)",
+   "year": 2018,
+   "id": "https://arxiv.org/abs/1812.00263",
+   "link": "https://arxiv.org/abs/1812.00263",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Cha22ap",
+   "title": "ClearBuds: wireless binaural earbuds for learning-based speech enhancement",
+   "year": 2022,
+   "id": "10.1145/3498361.3538933",
+   "link": "https://doi.org/10.1145/3498361.3538933",
+   "doi": "10.1145/3498361.3538933",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Cha25bl",
+   "title": "Determinants of photoplethysmography signal quality at the wrist",
+   "year": 2025,
+   "id": "10.1371/journal.pdig.0000585",
+   "link": "https://doi.org/10.1371/journal.pdig.0000585",
+   "doi": "10.1371/journal.pdig.0000585",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Che19c",
+   "title": "Design of foveated contact lens display for augmented reality.",
+   "year": 2019,
+   "id": "10.1364/oe.381200",
+   "link": "https://doi.org/10.1364/oe.381200",
+   "doi": "10.1364/oe.381200",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Che26kl",
+   "title": "Auditorily Embodied Conversational Agents: spatialization and situated audio cues",
+   "year": 2026,
+   "id": "10.1145/3772318.3791794",
+   "link": "https://doi.org/10.1145/3772318.3791794",
+   "doi": "10.1145/3772318.3791794",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Chi14f",
+   "title": "Surveying the comfort perception of the ergonomic design of bluetooth earphones",
+   "year": 2014,
+   "id": "10.3233/WOR-131723",
+   "link": "https://doi.org/10.3233/WOR-131723",
+   "doi": "10.3233/WOR-131723",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Chi16l",
+   "title": "Toward a Wirelessly Powered On-Lens Intraocular Pressure Monitoring System",
+   "year": 2016,
+   "id": "10.1109/JBHI.2016.2594058",
+   "link": "https://doi.org/10.1109/JBHI.2016.2594058",
+   "doi": "10.1109/JBHI.2016.2594058",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Chi26y",
+   "title": "Designing an Open-Back Enclosure to Mitigate Sound Leakage for Open-Ear Headphones",
+   "year": 2026,
+   "id": "10.1109/ACCESS.2025.3648340",
+   "link": "https://doi.org/10.1109/ACCESS.2025.3648340",
+   "doi": "10.1109/ACCESS.2025.3648340",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Cho20x",
+   "title": "Smartphone size and hand size on grip posture in one-handed hard key operations",
+   "year": 2020,
+   "id": "10.3390/app10238374",
+   "link": "https://doi.org/10.3390/app10238374",
+   "doi": "10.3390/app10238374",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Cho25aj",
+   "title": "Mixed-methods usability evaluation of COVID-19 home test kits",
+   "year": 2025,
+   "id": "10.1016/j.apergo.2025.104654",
+   "link": "https://doi.org/10.1016/j.apergo.2025.104654",
+   "doi": "10.1016/j.apergo.2025.104654",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Chu20p",
+   "title": "Packaging evaluation of consumer electronics products",
+   "year": 2020,
+   "id": "10.20965/ijat.2020.p0909",
+   "link": "https://doi.org/10.20965/ijat.2020.p0909",
+   "doi": "10.20965/ijat.2020.p0909",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Cic23b",
+   "title": "Contact Dermatitis to Diabetes Medical Devices",
+   "year": 2023,
+   "id": "10.3390/ijms241310697",
+   "link": "https://doi.org/10.3390/ijms241310697",
+   "doi": "10.3390/ijms241310697",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Col89b",
+   "title": "Emergency Stop Buttons on Hand-Held Teach Pendants",
+   "year": 1989,
+   "id": "10.1177/154193128903301511",
+   "link": "https://doi.org/10.1177/154193128903301511",
+   "doi": "10.1177/154193128903301511",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Com21",
+   "title": "Correlation Analysis of Different Measurement Places of Galvanic Skin Response in Test Groups Facing Pleasant and Unpleasant Stimuli",
+   "year": 2021,
+   "id": "10.3390/s21124210",
+   "link": "https://doi.org/10.3390/s21124210",
+   "doi": "10.3390/s21124210",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Cop26f",
+   "title": "Speaker Extraction for Multi-User Studies or Why Clip-on Mics Are Not Enough",
+   "year": 2026,
+   "id": "10.1145/3772363.3799342",
+   "link": "https://doi.org/10.1145/3772363.3799342",
+   "doi": "10.1145/3772363.3799342",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Cul21",
+   "title": "Practical protocols for using virtual reality in psychological research and practice",
+   "year": 2021,
+   "id": "10.3758/s13428-021-01543-3",
+   "link": "https://doi.org/10.3758/s13428-021-01543-3",
+   "doi": "10.3758/s13428-021-01543-3",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Cus23b",
+   "title": "Speech level discrepancy around the head of a talker",
+   "year": 2023,
+   "id": "10.25144/17277",
+   "link": "https://doi.org/10.25144/17277",
+   "doi": "10.25144/17277",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Dan16i",
+   "title": "Microbial Contamination of Contact Lens Storage Cases During Daily Wear Use",
+   "year": 2016,
+   "id": "10.1097/OPX.0000000000000886",
+   "link": "https://doi.org/10.1097/OPX.0000000000000886",
+   "doi": "10.1097/OPX.0000000000000886",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Data Cards",
+   "title": "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI (Pushkarna et al.)",
+   "year": null,
+   "id": "https://arxiv.org/abs/2204.01075",
+   "link": "https://arxiv.org/abs/2204.01075",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Datasheets",
+   "title": "Datasheets for Datasets (Gebru et al.)",
+   "year": null,
+   "id": "https://arxiv.org/abs/1803.09010",
+   "link": "https://arxiv.org/abs/1803.09010",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Den19k",
+   "title": "On the limitations of sound localization with hearing devices.",
+   "year": 2019,
+   "id": "10.1121/1.5126521",
+   "link": "https://doi.org/10.1121/1.5126521",
+   "doi": "10.1121/1.5126521",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Dep25c",
+   "title": "Offline Synchronization of Signals From Multiple Wireless Sensors",
+   "year": 2025,
+   "id": "10.1109/JSEN.2024.3519905",
+   "link": "https://doi.org/10.1109/JSEN.2024.3519905",
+   "doi": "10.1109/JSEN.2024.3519905",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Deu24",
+   "title": "Substitute Buttons: tactile perception of physical buttons",
+   "year": 2024,
+   "id": "10.3390/mti8030015",
+   "link": "https://doi.org/10.3390/mti8030015",
+   "doi": "10.3390/mti8030015",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Dia21d",
+   "title": "Mismatch between jar opening demands and wrist torque strength of consumers in Iran",
+   "year": 2021,
+   "id": "10.1016/j.apergo.2021.103421",
+   "link": "https://doi.org/10.1016/j.apergo.2021.103421",
+   "doi": "10.1016/j.apergo.2021.103421",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Dij15",
+   "title": "In Sync: The Effect of Physiology Feedback on the Match between Heart Rate and Self-Reported Stress",
+   "year": 2015,
+   "id": "10.1155/2015/134606",
+   "link": "https://doi.org/10.1155/2015/134606",
+   "doi": "10.1155/2015/134606",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Dij16",
+   "title": "Deceptive visualizations and user bias",
+   "year": 2016,
+   "id": "10.1145/2968219.2968326",
+   "link": "https://doi.org/10.1145/2968219.2968326",
+   "doi": "10.1145/2968219.2968326",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Do23b",
+   "title": "Powering for Privacy / Candid Mic (USENIX Security)",
+   "year": 2023,
+   "id": "https://www.semanticscholar.org/paper/da8cb0dbb139c57049057b8ef1e56959cde50675",
+   "link": "https://www.semanticscholar.org/paper/da8cb0dbb139c57049057b8ef1e56959cde50675",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Do26",
+   "title": "Physically-intuitive Privacy and Security, 2026 (preprint)",
+   "year": 2026,
+   "id": "10.48550/arXiv.2604.00312",
+   "link": "https://doi.org/10.48550/arXiv.2604.00312",
+   "doi": "10.48550/arXiv.2604.00312",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Dog26d",
+   "title": "Physics-based design space analysis for inductive wireless power transfer in cochlear implants",
+   "year": 2026,
+   "id": "10.1038/s41598-026-69074-5",
+   "link": "https://doi.org/10.1038/s41598-026-69074-5",
+   "doi": "10.1038/s41598-026-69074-5",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Doi17b",
+   "title": "Shapes of tactile signs for distinguishable identification on body soap containers",
+   "year": 2017,
+   "id": "10.20965/jaciii.2017.p0100",
+   "link": "https://doi.org/10.20965/jaciii.2017.p0100",
+   "doi": "10.20965/jaciii.2017.p0100",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Doo12",
+   "title": "Emotional sweating across the body: comparing 16 different skin conductance measurement locations.",
+   "year": 2012,
+   "id": "10.1016/j.physbeh.2012.01.020",
+   "link": "https://doi.org/10.1016/j.physbeh.2012.01.020",
+   "doi": "10.1016/j.physbeh.2012.01.020",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Dub20f",
+   "title": "When Speakers Are All Ears: misactivations of smart speakers",
+   "year": 2020,
+   "id": "10.2478/popets-2020-0072",
+   "link": "https://doi.org/10.2478/popets-2020-0072",
+   "doi": "10.2478/popets-2020-0072",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Dum22",
+   "title": "Antimicrobial Efficacy of an Ultraviolet-C Device against Microorganisms Related to Contact Lens Adverse Events",
+   "year": 2022,
+   "id": "10.3390/antibiotics11050699",
+   "link": "https://doi.org/10.3390/antibiotics11050699",
+   "doi": "10.3390/antibiotics11050699",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Dys23",
+   "title": "Evaluating the Irritant Factors of Silicone and Hydrocolloid Skin Contact Adhesives Using Trans-Epidermal Water Loss, Protein Stripping, Erythema, and Ease of Removal",
+   "year": 2023,
+   "id": "10.1021/acsabm.3c00874",
+   "link": "https://doi.org/10.1021/acsabm.3c00874",
+   "doi": "10.1021/acsabm.3c00874",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Eck24",
+   "title": "Temporal precision and accuracy of audio-visual stimuli in mixed reality systems",
+   "year": 2024,
+   "id": "10.1371/journal.pone.0295817",
+   "link": "https://doi.org/10.1371/journal.pone.0295817",
+   "doi": "10.1371/journal.pone.0295817",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Ege25",
+   "title": "Verbal Interruption in Conversations with an Intelligent Virtual Agent in VR",
+   "year": 2025,
+   "id": "10.1145/3694907.3765918",
+   "link": "https://doi.org/10.1145/3694907.3765918",
+   "doi": "10.1145/3694907.3765918",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Eil20",
+   "title": "How the Viscoelastic and Sweat-Absorbing Properties of Skin Adhesives Affect Their Performance during Perspiration",
+   "year": 2020,
+   "id": "10.1021/acsapm.0c00882",
+   "link": "https://doi.org/10.1021/acsapm.0c00882",
+   "doi": "10.1021/acsapm.0c00882",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Eir06",
+   "title": "User Preferences for Auditory Device-driven Menu Navigation",
+   "year": 2006,
+   "id": "10.1177/154193120605001777",
+   "link": "https://doi.org/10.1177/154193120605001777",
+   "doi": "10.1177/154193120605001777",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Fer07",
+   "title": "Push-to-talk ain't always bad!",
+   "year": 2007,
+   "id": "https://www.semanticscholar.org/paper/90e0e00099ee4df973d97bed18a87054a42657f7",
+   "link": "https://www.semanticscholar.org/paper/90e0e00099ee4df973d97bed18a87054a42657f7",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Fer19q",
+   "title": "Head Motion Tracking Through in-Ear Wearables",
+   "year": 2019,
+   "id": "10.1145/3345615.3361131",
+   "link": "https://doi.org/10.1145/3345615.3361131",
+   "doi": "10.1145/3345615.3361131",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Fer21p",
+   "title": "Enabling In-Ear Magnetic Sensing: Automatic and User Transparent Magnetometer Calibration",
+   "year": 2021,
+   "id": "10.1109/PERCOM50583.2021.9439112",
+   "link": "https://doi.org/10.1109/PERCOM50583.2021.9439112",
+   "doi": "10.1109/PERCOM50583.2021.9439112",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Fer23b",
+   "title": "Feasibility of Electrodermal Activity and Photoplethysmography Data Acquisition at the Foot Using a Sock Form Factor",
+   "year": 2023,
+   "id": "10.3390/s23020620",
+   "link": "https://doi.org/10.3390/s23020620",
+   "doi": "10.3390/s23020620",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Fis20h",
+   "title": "Fluid Reservoir Thickness and Corneal Edema during Open-eye Scleral Lens Wear",
+   "year": 2020,
+   "id": "10.1097/OPX.0000000000001558",
+   "link": "https://doi.org/10.1097/OPX.0000000000001558",
+   "doi": "10.1097/OPX.0000000000001558",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Fog23",
+   "title": "Novel silicone elastomer contact lenses designed for simultaneous viewing of distance and near eye displays",
+   "year": 2023,
+   "id": "10.1016/j.clae.2023.101870",
+   "link": "https://doi.org/10.1016/j.clae.2023.101870",
+   "doi": "10.1016/j.clae.2023.101870",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Fot11b",
+   "title": "Wireless Power Transfer in Loosely Coupled Links: Coil Misalignment Model",
+   "year": 2011,
+   "id": "10.1109/TMAG.2010.2093534",
+   "link": "https://doi.org/10.1109/TMAG.2010.2093534",
+   "doi": "10.1109/TMAG.2010.2093534",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Fu20c",
+   "title": "A systematic review on ear anthropometry and its industrial design applications",
+   "year": 2020,
+   "id": "10.1002/hfm.20832",
+   "link": "https://doi.org/10.1002/hfm.20832",
+   "doi": "10.1002/hfm.20832",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Ged14b",
+   "title": "Grayscale marking of anodized aluminium plate by picosecond laser",
+   "year": 2014,
+   "id": "10.2961/JLMN.2014.03.0017",
+   "link": "https://doi.org/10.2961/JLMN.2014.03.0017",
+   "doi": "10.2961/JLMN.2014.03.0017",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Geo22",
+   "title": "The packaging redesign issue – space exploitation and environmental benefits",
+   "year": 2022,
+   "id": "10.1108/meq-08-2021-0195",
+   "link": "https://doi.org/10.1108/meq-08-2021-0195",
+   "doi": "10.1108/meq-08-2021-0195",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Gon21m",
+   "title": "Temperature Elevation in the Human Eye Due To Intraocular Projection Prosthesis Device",
+   "year": 2021,
+   "id": "10.1115/1.4050237",
+   "link": "https://doi.org/10.1115/1.4050237",
+   "doi": "10.1115/1.4050237",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Goy98",
+   "title": "Designing best-in-class impact-tolerant cellular phones and other portable products",
+   "year": 1998,
+   "id": "10.1002/BLTJ.2123",
+   "link": "https://doi.org/10.1002/BLTJ.2123",
+   "doi": "10.1002/BLTJ.2123",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Gra25o",
+   "title": "Vocalizing User Feedback: input modality and self-disclosure",
+   "year": 2025,
+   "id": "10.1145/3757701",
+   "link": "https://doi.org/10.1145/3757701",
+   "doi": "10.1145/3757701",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Gri22k",
+   "title": "Human Head Yaw Estimation Based on Two 3-Axis Accelerometers",
+   "year": 2022,
+   "id": "10.1109/JSEN.2022.3185712",
+   "link": "https://doi.org/10.1109/JSEN.2022.3185712",
+   "doi": "10.1109/JSEN.2022.3185712",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Gru14f",
+   "title": "Emergency Medical Equipment Storage",
+   "year": 2014,
+   "id": "10.1177/0018720813514605",
+   "link": "https://doi.org/10.1177/0018720813514605",
+   "doi": "10.1177/0018720813514605",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Gui86",
+   "title": "Emergency stop devices and the human factors of response (tesis de máster)",
+   "year": 1986,
+   "id": "https://www.semanticscholar.org/paper/ce69dd8c672fcc7d2076ef2ee5b67c9abe9f2ab1",
+   "link": "https://www.semanticscholar.org/paper/ce69dd8c672fcc7d2076ef2ee5b67c9abe9f2ab1",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Had17c",
+   "title": "Effects of Flexible Dry Electrode Design on Electrodermal Activity Stimulus Response Detection",
+   "year": 2017,
+   "id": "10.1109/TBME.2017.2754220",
+   "link": "https://doi.org/10.1109/TBME.2017.2754220",
+   "doi": "10.1109/TBME.2017.2754220",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Har10j",
+   "title": "The validity of wireless iButtons® and thermistors for human skin temperature measurement",
+   "year": 2010,
+   "id": "10.1088/0967-3334/31/1/007",
+   "link": "https://doi.org/10.1088/0967-3334/31/1/007",
+   "doi": "10.1088/0967-3334/31/1/007",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Har19ab",
+   "title": "Quantitative Comparison of Photoplethysmographic Waveform Characteristics: Effect of Measurement Site",
+   "year": 2019,
+   "id": "10.3389/fphys.2019.00198",
+   "link": "https://doi.org/10.3389/fphys.2019.00198",
+   "doi": "10.3389/fphys.2019.00198",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "He23j",
+   "title": "Towards Bone-Conducted Vibration Speech Enhancement on Head-Mounted Wearables",
+   "year": 2023,
+   "id": "10.1145/3581791.3596832",
+   "link": "https://doi.org/10.1145/3581791.3596832",
+   "doi": "10.1145/3581791.3596832",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Her08i",
+   "title": "Control mechanisms and orientations for hand-held devices",
+   "year": 2008,
+   "id": "10.1177/154193120805202008",
+   "link": "https://doi.org/10.1177/154193120805202008",
+   "doi": "10.1177/154193120805202008",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Her17n",
+   "title": "Allergic contact dermatitis caused by isobornyl acrylate in Freestyle® Libre, a newly introduced glucose sensor",
+   "year": 2017,
+   "id": "10.1111/cod.12866",
+   "link": "https://doi.org/10.1111/cod.12866",
+   "doi": "10.1111/cod.12866",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Hir13b",
+   "title": "Numerical analysis of specific absorption rate in the human head due to a 13.56 MHz RFID-based intra-ocular pressure measurement system",
+   "year": 2013,
+   "id": "10.1088/0031-9155/58/18/N267",
+   "link": "https://doi.org/10.1088/0031-9155/58/18/N267",
+   "doi": "10.1088/0031-9155/58/18/N267",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Hit23",
+   "title": "The influence of food packaging on independent eating in individuals with hand impairments",
+   "year": 2023,
+   "id": "10.1080/09638288.2023.2247982",
+   "link": "https://doi.org/10.1080/09638288.2023.2247982",
+   "doi": "10.1080/09638288.2023.2247982",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Hof00f",
+   "title": "Compression and cushioning characteristics of moulded pulp packaging",
+   "year": 2000,
+   "id": "10.1002/1099-1522(200009",
+   "link": "https://doi.org/10.1002/1099-1522(200009",
+   "doi": "10.1002/1099-1522(200009",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Hoh24b",
+   "title": "Typing or Speaking? Text and voice answers on sensitive topics",
+   "year": 2024,
+   "id": "10.1177/08944393231160961",
+   "link": "https://doi.org/10.1177/08944393231160961",
+   "doi": "10.1177/08944393231160961",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Hol18b",
+   "title": "On Being Told How We Feel",
+   "year": 2018,
+   "id": "10.1145/3264924",
+   "link": "https://doi.org/10.1145/3264924",
+   "doi": "10.1145/3264924",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Hol24n",
+   "title": "Review of Medical Adhesive Technology in the Context of Medical Adhesive-Related Skin Injury.",
+   "year": 2024,
+   "id": "10.1097/WON.0000000000001115",
+   "link": "https://doi.org/10.1097/WON.0000000000001115",
+   "doi": "10.1097/WON.0000000000001115",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Hon12b",
+   "title": "Lightweight, low-cost, side-mounted mobile eye tracking system",
+   "year": 2012,
+   "id": "10.1109/WNYIPW.2012.6466645",
+   "link": "https://doi.org/10.1109/WNYIPW.2012.6466645",
+   "doi": "10.1109/WNYIPW.2012.6466645",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Hor21l",
+   "title": "Back to reality: transition techniques from HMD-based experiences",
+   "year": 2021,
+   "id": "10.1007/s11042-021-11317-w",
+   "link": "https://doi.org/10.1007/s11042-021-11317-w",
+   "doi": "10.1007/s11042-021-11317-w",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Hor26j",
+   "title": "An integrated experimental-computational electromagnetic-thermal framework for predicting bioheat response of the human head to wearable wireless devices.",
+   "year": 2026,
+   "id": "10.1016/j.jtherbio.2026.104570",
+   "link": "https://doi.org/10.1016/j.jtherbio.2026.104570",
+   "doi": "10.1016/j.jtherbio.2026.104570",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Hos22",
+   "title": "Comparison of Electrodermal Activity from Multiple Body Locations Based on Standard EDA Indices’ Quality and Robustness against Motion Artifact",
+   "year": 2022,
+   "id": "10.3390/s22093177",
+   "link": "https://doi.org/10.3390/s22093177",
+   "doi": "10.3390/s22093177",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "How16e",
+   "title": "Biosignals as Social Cues: Ambiguity and Emotional Interpretation in Social Displays of Skin Conductance",
+   "year": 2016,
+   "id": "10.1145/2901790.2901850",
+   "link": "https://doi.org/10.1145/2901790.2901850",
+   "doi": "10.1145/2901790.2901850",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "How18",
+   "title": "Tensions of Data-Driven Reflection: A Case Study of Real-Time Emotional Biosensing",
+   "year": 2018,
+   "id": "10.1145/3173574.3174005",
+   "link": "https://doi.org/10.1145/3173574.3174005",
+   "doi": "10.1145/3173574.3174005",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Hu24d",
+   "title": "From lab to life: Evaluating the reliability and validity of psychophysiological data from wearable devices in laboratory and ambulatory settings",
+   "year": 2024,
+   "id": "10.3758/s13428-024-02387-3",
+   "link": "https://doi.org/10.3758/s13428-024-02387-3",
+   "doi": "10.3758/s13428-024-02387-3",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "ICN20",
+   "title": "ICNIRP. Guidelines for limiting exposure to electromagnetic fields (100 kHz to 300 GHz). Health Physics 118(5):483–524",
+   "year": 2020,
+   "id": "10.1097/HP.0000000000001210",
+   "link": "https://doi.org/10.1097/HP.0000000000001210",
+   "doi": "10.1097/HP.0000000000001210",
+   "read_as": "",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Irv03",
+   "title": "Effects of scleral search coil wear on visual function.",
+   "year": 2003,
+   "id": "10.1167/IOVS.01-0926",
+   "link": "https://doi.org/10.1167/IOVS.01-0926",
+   "doi": "10.1167/IOVS.01-0926",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Jan22i",
+   "title": "Graphene e-tattoos for unobstructive ambulatory electrodermal activity sensing on the palm enabled by heterogeneous serpentine ribbons",
+   "year": 2022,
+   "id": "10.1038/s41467-022-34406-2",
+   "link": "https://doi.org/10.1038/s41467-022-34406-2",
+   "doi": "10.1038/s41467-022-34406-2",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Jen24g",
+   "title": "Chemical resistance testing of plastics – detergents and disinfectants",
+   "year": 2024,
+   "id": "10.1016/j.jhin.2024.04.023",
+   "link": "https://doi.org/10.1016/j.jhin.2024.04.023",
+   "doi": "10.1016/j.jhin.2024.04.023",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Jeo19b",
+   "title": "Modular and Reconfigurable Wireless E‐Tattoos for Personalized Sensing",
+   "year": 2019,
+   "id": "10.1002/admt.201900117",
+   "link": "https://doi.org/10.1002/admt.201900117",
+   "doi": "10.1002/admt.201900117",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Jeo23e",
+   "title": "Slim and robust eye tracker on eyeglass temples with NIR patterned mirrors.",
+   "year": 2023,
+   "id": "10.1364/oe.505530",
+   "link": "https://doi.org/10.1364/oe.505530",
+   "doi": "10.1364/oe.505530",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Kan93",
+   "title": "Operation of Controls on Consumer Products by Physically Impaired Users",
+   "year": 1993,
+   "id": "10.1177/001872089303500207",
+   "link": "https://doi.org/10.1177/001872089303500207",
+   "doi": "10.1177/001872089303500207",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE",
+    "case"
+   ]
+  },
+  {
+   "key": "Kar23m",
+   "title": "A High-Performance, Low Power Research Hearing Aid featuring a High-Level Programmable Custom 22nm FDSOI SoC",
+   "year": 2023,
+   "id": "10.1109/EMBC40787.2023.10340206",
+   "link": "https://doi.org/10.1109/EMBC40787.2023.10340206",
+   "doi": "10.1109/EMBC40787.2023.10340206",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS",
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Kas20",
+   "title": "Bilateral comparison of traditional and alternate electrodermal measurement sites.",
+   "year": 2020,
+   "id": "10.1111/psyp.13645",
+   "link": "https://doi.org/10.1111/psyp.13645",
+   "doi": "10.1111/psyp.13645",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kas25b",
+   "title": "Pulse rate variability is not the same as heart rate variability: findings from a large, diverse clinical population study",
+   "year": 2025,
+   "id": "10.3389/fphys.2025.1630032",
+   "link": "https://doi.org/10.3389/fphys.2025.1630032",
+   "doi": "10.3389/fphys.2025.1630032",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Ken15e",
+   "title": "Microphone Handling Noise: perceptual threshold and effects on audio quality",
+   "year": 2015,
+   "id": "10.1371/journal.pone.0140256",
+   "link": "https://doi.org/10.1371/journal.pone.0140256",
+   "doi": "10.1371/journal.pone.0140256",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ken24d",
+   "title": "Returning individual research results to participants: Values, preferences, and expectations",
+   "year": 2024,
+   "id": "10.1017/cts.2024.568",
+   "link": "https://doi.org/10.1017/cts.2024.568",
+   "doi": "10.1017/cts.2024.568",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Kes84",
+   "title": "A non-head-mounted microphone for discrete utterance recognition",
+   "year": 1984,
+   "id": "10.1109/ICASSP.1984.1172354",
+   "link": "https://doi.org/10.1109/ICASSP.1984.1172354",
+   "doi": "10.1109/ICASSP.1984.1172354",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Kha20h",
+   "title": "A laser emitting contact lens for eye tracking",
+   "year": 2020,
+   "id": "10.1038/s41598-020-71233-1",
+   "link": "https://doi.org/10.1038/s41598-020-71233-1",
+   "doi": "10.1038/s41598-020-71233-1",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Kha20k",
+   "title": "Allergic Contact Dermatitis to Components of Wearable Adhesive Health Devices",
+   "year": 2020,
+   "id": "10.1097/DER.0000000000000575",
+   "link": "https://doi.org/10.1097/DER.0000000000000575",
+   "doi": "10.1097/DER.0000000000000575",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kim15o",
+   "title": "Eyeglasses-powered, contact lens-like platform with high power transfer efficiency",
+   "year": 2015,
+   "id": "10.1007/s10544-015-9979-0",
+   "link": "https://doi.org/10.1007/s10544-015-9979-0",
+   "doi": "10.1007/s10544-015-9979-0",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Kim20o",
+   "title": "Fully Integrated, Stretchable, Wireless Skin‐Conformal Bioelectronics for Continuous Stress Monitoring in Daily Life",
+   "year": 2020,
+   "id": "10.1002/advs.202000810",
+   "link": "https://doi.org/10.1002/advs.202000810",
+   "doi": "10.1002/advs.202000810",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kim21w",
+   "title": "Central-to-peripheral corneal edema during wear of embedded-component contact lenses.",
+   "year": 2021,
+   "id": "10.1016/j.clae.2021.101443",
+   "link": "https://doi.org/10.1016/j.clae.2021.101443",
+   "doi": "10.1016/j.clae.2021.101443",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Kim26eg",
+   "title": "Wireless, skin-interfaced multimodal sensing system for continuous psychophysiological monitoring—A wearable polygraph device",
+   "year": 2026,
+   "id": "10.1126/sciadv.aed3162",
+   "link": "https://doi.org/10.1126/sciadv.aed3162",
+   "doi": "10.1126/sciadv.aed3162",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kle17c",
+   "title": "Simple, Transparent, and Flexible Automated Quality Assessment Procedures for Ambulatory Electrodermal Activity Data",
+   "year": 2017,
+   "id": "10.1109/TBME.2017.2758643",
+   "link": "https://doi.org/10.1109/TBME.2017.2758643",
+   "doi": "10.1109/TBME.2017.2758643",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Klo11",
+   "title": "Investigation of adhesion of modern wound dressings: a comparative analysis of 56 different wound dressings",
+   "year": 2011,
+   "id": "10.1111/j.1468-3083.2010.03886.x",
+   "link": "https://doi.org/10.1111/j.1468-3083.2010.03886.x",
+   "doi": "10.1111/j.1468-3083.2010.03886.x",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kni18c",
+   "title": "The Dream is Collapsing: The Experience of Exiting VR",
+   "year": 2018,
+   "id": "10.1145/3173574.3174057",
+   "link": "https://doi.org/10.1145/3173574.3174057",
+   "doi": "10.1145/3173574.3174057",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Koe14c",
+   "title": "Enhancing text entry rate with single-switch scanning",
+   "year": 2014,
+   "id": "10.1682/JRRD.2013.09.0201",
+   "link": "https://doi.org/10.1682/JRRD.2013.09.0201",
+   "doi": "10.1682/JRRD.2013.09.0201",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Kon14c",
+   "title": "Comparison of Output Devices for Augmented Audio Reality",
+   "year": 2014,
+   "id": "10.1587/TRANSINF.E97.D.2114",
+   "link": "https://doi.org/10.1587/TRANSINF.E97.D.2114",
+   "doi": "10.1587/TRANSINF.E97.D.2114",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Kot24b",
+   "title": "Lab Streaming Layer",
+   "year": 2024,
+   "id": "10.1162/IMAG.a.136",
+   "link": "https://doi.org/10.1162/IMAG.a.136",
+   "doi": "10.1162/IMAG.a.136",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE",
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Kow19b",
+   "title": "Scleral lens centration: The influence of centre thickness, scleral topography, and apical clearance.",
+   "year": 2019,
+   "id": "10.1016/j.clae.2019.11.013",
+   "link": "https://doi.org/10.1016/j.clae.2019.11.013",
+   "doi": "10.1016/j.clae.2019.11.013",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Kru96c",
+   "title": "Strength and durability studies of polypropylene hinges",
+   "year": 1996,
+   "id": "10.3176/eng.1996.1.08",
+   "link": "https://doi.org/10.3176/eng.1996.1.08",
+   "doi": "10.3176/eng.1996.1.08",
+   "read_as": "full text",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Kus11",
+   "title": "Comparison of blood volume pulse and skin conductance responses to mental and affective stimuli at different anatomical sites",
+   "year": 2011,
+   "id": "10.1088/0967-3334/32/10/002",
+   "link": "https://doi.org/10.1088/0967-3334/32/10/002",
+   "doi": "10.1088/0967-3334/32/10/002",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kus18c",
+   "title": "Dry electrodes for bioimpedance measurements—design, characterization and comparison",
+   "year": 2018,
+   "id": "10.1088/2057-1976/aaea59",
+   "link": "https://doi.org/10.1088/2057-1976/aaea59",
+   "doi": "10.1088/2057-1976/aaea59",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Kwo96",
+   "title": "Optimum Design for Emergency Stop Button on Robot Teach Pendants",
+   "year": 1996,
+   "id": "10.1080/10803548.1996.11076349",
+   "link": "https://doi.org/10.1080/10803548.1996.11076349",
+   "doi": "10.1080/10803548.1996.11076349",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Lan07i",
+   "title": "Real-ear measurement verification for open, non-occluding hearing instruments",
+   "year": 2007,
+   "id": "10.1080/14992020601083313",
+   "link": "https://doi.org/10.1080/14992020601083313",
+   "doi": "10.1080/14992020601083313",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Lan25q",
+   "title": "SharkTooth: A Scalable Real-Time Algorithm for BLE-Based Wireless Body Sensor Networks Synchronization",
+   "year": 2025,
+   "id": "10.1109/JIOT.2025.3602162",
+   "link": "https://doi.org/10.1109/JIOT.2025.3602162",
+   "doi": "10.1109/JIOT.2025.3602162",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Lau18e",
+   "title": "Alexa, Are You Listening?",
+   "year": 2018,
+   "id": "10.1145/3274371",
+   "link": "https://doi.org/10.1145/3274371",
+   "doi": "10.1145/3274371",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Lax24",
+   "title": "Conventional versus task-based package organization for out-of-hospital emergency kits",
+   "year": 2024,
+   "id": "10.1186/s13049-024-01309-8",
+   "link": "https://doi.org/10.1186/s13049-024-01309-8",
+   "doi": "10.1186/s13049-024-01309-8",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Lee02d",
+   "title": "Acceptable cap torques for processed food containers for aged women",
+   "year": 2002,
+   "id": "10.1177/154193120204600206",
+   "link": "https://doi.org/10.1177/154193120204600206",
+   "doi": "10.1177/154193120204600206",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Lee16al",
+   "title": "Handling Do-Not-Know Answers",
+   "year": 2016,
+   "id": "10.1177/0894439315573744",
+   "link": "https://doi.org/10.1177/0894439315573744",
+   "doi": "10.1177/0894439315573744",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Lee18af",
+   "title": "Anthropometric analysis of 3D ear scans of Koreans and Caucasians for ear product design",
+   "year": 2018,
+   "id": "10.1080/00140139.2018.1493150",
+   "link": "https://doi.org/10.1080/00140139.2018.1493150",
+   "doi": "10.1080/00140139.2018.1493150",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Lee24c",
+   "title": "Contact lens holographic projection display based on curved volume‐holographic optical element",
+   "year": 2024,
+   "id": "10.4218/etrij.2023-0508",
+   "link": "https://doi.org/10.4218/etrij.2023-0508",
+   "doi": "10.4218/etrij.2023-0508",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Leu18",
+   "title": "Measuring the conditioned response: A comparison of pupillometry, skin conductance, and startle electromyography",
+   "year": 2018,
+   "id": "10.1111/psyp.13283",
+   "link": "https://doi.org/10.1111/psyp.13283",
+   "doi": "10.1111/psyp.13283",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Li23aw",
+   "title": "Application-layer time synchronization for BLE biosignal sensors",
+   "year": 2023,
+   "id": "10.3390/s23083954",
+   "link": "https://doi.org/10.3390/s23083954",
+   "doi": "10.3390/s23083954",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE",
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Li24z",
+   "title": "E-Tattoos: Toward Functional but Imperceptible Interfacing with Human Skin.",
+   "year": 2024,
+   "id": "10.1021/acs.chemrev.3c00626",
+   "link": "https://doi.org/10.1021/acs.chemrev.3c00626",
+   "doi": "10.1021/acs.chemrev.3c00626",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Lie19",
+   "title": "A standardized validity assessment protocol for physiological signals from wearable technology: Methodological underpinnings and an application to the E4 biosensor",
+   "year": 2019,
+   "id": "10.3758/s13428-019-01263-9",
+   "link": "https://doi.org/10.3758/s13428-019-01263-9",
+   "doi": "10.3758/s13428-019-01263-9",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Lin11",
+   "title": "A single-pixel wireless contact lens display",
+   "year": 2011,
+   "id": "10.1088/0960-1317/21/12/125014",
+   "link": "https://doi.org/10.1088/0960-1317/21/12/125014",
+   "doi": "10.1088/0960-1317/21/12/125014",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Liu17o",
+   "title": "Silicone-based adhesives for long-term skin application: cleaning protocols and their effect on peel strength",
+   "year": 2017,
+   "id": "10.1088/2057-1976/aa91fb",
+   "link": "https://doi.org/10.1088/2057-1976/aa91fb",
+   "doi": "10.1088/2057-1976/aa91fb",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Lop24m",
+   "title": "Noise-Robust Hearing Aid Voice Control",
+   "year": 2024,
+   "id": "10.1109/LSP.2024.3512377",
+   "link": "https://doi.org/10.1109/LSP.2024.3512377",
+   "doi": "10.1109/LSP.2024.3512377",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Lor13",
+   "title": "Tolerability of 24-Hour Intraocular Pressure Monitoring of a Pressure-sensitive Contact Lens",
+   "year": 2013,
+   "id": "10.1097/IJG.0b013e318241b874",
+   "link": "https://doi.org/10.1097/IJG.0b013e318241b874",
+   "doi": "10.1097/IJG.0b013e318241b874",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "LSL",
+   "title": "Lab Streaming Layer · Time Synchronization (documentación)",
+   "year": null,
+   "id": "https://labstreaminglayer.readthedocs.io/info/time_synchronization.html",
+   "link": "https://labstreaminglayer.readthedocs.io/info/time_synchronization.html",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Lud18b",
+   "title": "Evaluation of antifingerprint properties of plastic surfaces",
+   "year": 2018,
+   "id": "10.1155/2018/1895683",
+   "link": "https://doi.org/10.1155/2018/1895683",
+   "doi": "10.1155/2018/1895683",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Lyo04",
+   "title": "Expert chording text entry on the Twiddler one-handed keyboard",
+   "year": 2004,
+   "id": "10.1109/ISWC.2004.19",
+   "link": "https://doi.org/10.1109/ISWC.2004.19",
+   "doi": "10.1109/ISWC.2004.19",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ma20f",
+   "title": "Enhanced Inductive Link Using Perpendicular Transmitting Coils in Wireless Power Transfer for Visual Implants",
+   "year": 2020,
+   "id": "10.1109/IPEMC-ECCEAsia48364.2020.9367955",
+   "link": "https://doi.org/10.1109/IPEMC-ECCEAsia48364.2020.9367955",
+   "doi": "10.1109/IPEMC-ECCEAsia48364.2020.9367955",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Maa26d",
+   "title": "The Role of Packaging in Smart Home Design",
+   "year": 2026,
+   "id": "10.21606/drs.2026.2076",
+   "link": "https://doi.org/10.21606/drs.2026.2076",
+   "doi": "10.21606/drs.2026.2076",
+   "read_as": "full text",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Mac12i",
+   "title": "Sudomotor responses from glabrous and non‐glabrous skin during cognitive and painful stimulations following passive heating",
+   "year": 2012,
+   "id": "10.1111/j.1748-1716.2011.02362.x",
+   "link": "https://doi.org/10.1111/j.1748-1716.2011.02362.x",
+   "doi": "10.1111/j.1748-1716.2011.02362.x",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mac18b",
+   "title": "Skin Temperature Measurement Using Contact Thermometry: A Systematic Review of Setup Variables and Their Effects on Measured Values",
+   "year": 2018,
+   "id": "10.3389/fphys.2018.00029",
+   "link": "https://doi.org/10.3389/fphys.2018.00029",
+   "doi": "10.3389/fphys.2018.00029",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mac18n",
+   "title": "Validity of contact skin temperature sensors under different environmental conditions with and without fabric coverage: characterisation and correction",
+   "year": 2018,
+   "id": "10.1007/s00484-018-1589-0",
+   "link": "https://doi.org/10.1007/s00484-018-1589-0",
+   "doi": "10.1007/s00484-018-1589-0",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mac18o",
+   "title": "Contact skin temperature measurements and associated effects of obstructing local sweat evaporation during mild exercise-induced heat stress",
+   "year": 2018,
+   "id": "10.1088/1361-6579/aaca85",
+   "link": "https://doi.org/10.1088/1361-6579/aaca85",
+   "doi": "10.1088/1361-6579/aaca85",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mac21u",
+   "title": "A Thermal Skin Model for Comparing Contact Skin Temperature Sensors and Assessing Measurement Errors",
+   "year": 2021,
+   "id": "10.3390/s21144906",
+   "link": "https://doi.org/10.3390/s21144906",
+   "doi": "10.3390/s21144906",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mah87",
+   "title": "Another look at the relationship of electrodermal activity to electrode contact area.",
+   "year": 1987,
+   "id": "10.1111/J.1469-8986.1987.TB00280.X",
+   "link": "https://doi.org/10.1111/J.1469-8986.1987.TB00280.X",
+   "doi": "10.1111/J.1469-8986.1987.TB00280.X",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Maj23e",
+   "title": "Manual performance when using push buttons following cold water hand immersion",
+   "year": 2023,
+   "id": "10.1016/j.apergo.2023.104127",
+   "link": "https://doi.org/10.1016/j.apergo.2023.104127",
+   "doi": "10.1016/j.apergo.2023.104127",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Man12i",
+   "title": "Continuous 24-hour Intraocular Pressure Monitoring With a Contact Lens Sensor: Safety, Tolerability, and Reproducibility in Glaucoma Patients",
+   "year": 2012,
+   "id": "10.1001/archophthalmol.2012.2280",
+   "link": "https://doi.org/10.1001/archophthalmol.2012.2280",
+   "doi": "10.1001/archophthalmol.2012.2280",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Man94",
+   "title": "Design of hand-held remotes for older persons with impairments",
+   "year": 1994,
+   "id": "10.1080/10400435.1994.10132238",
+   "link": "https://doi.org/10.1080/10400435.1994.10132238",
+   "doi": "10.1080/10400435.1994.10132238",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Mas22n",
+   "title": "Multipurpose Bio-Monitored Integrated Circuit in a Contact Lens Eye-Tracker",
+   "year": 2022,
+   "id": "10.3390/s22020595",
+   "link": "https://doi.org/10.3390/s22020595",
+   "doi": "10.3390/s22020595",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Mas25p",
+   "title": "Mitigating Response Delays in Free-Form Conversations with LLM-powered Virtual Agents",
+   "year": 2025,
+   "id": "10.1145/3719160.3736636",
+   "link": "https://doi.org/10.1145/3719160.3736636",
+   "doi": "10.1145/3719160.3736636",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Mat19v",
+   "title": "Typing Slowly but Screen-Free: entirely auditory keyboards",
+   "year": 2019,
+   "id": "10.1145/3308561.3353789",
+   "link": "https://doi.org/10.1145/3308561.3353789",
+   "doi": "10.1145/3308561.3353789",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Mat23o",
+   "title": "Emotion Recognition from Physiological Signals Collected with a Wrist Device and Emotional Recall",
+   "year": 2023,
+   "id": "10.3390/bioengineering10111308",
+   "link": "https://doi.org/10.3390/bioengineering10111308",
+   "doi": "10.3390/bioengineering10111308",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mbi23",
+   "title": "Adhesives for medical application - Peel strength testing and evaluation of biophysical skin response.",
+   "year": 2023,
+   "id": "10.1016/j.jmbbm.2023.106168",
+   "link": "https://doi.org/10.1016/j.jmbbm.2023.106168",
+   "doi": "10.1016/j.jmbbm.2023.106168",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mcm23c",
+   "title": "Multiwavelength photoplethysmography signal analysis as a function of varied wrist contact pressure",
+   "year": 2023,
+   "id": "10.1117/12.2649531",
+   "link": "https://doi.org/10.1117/12.2649531",
+   "doi": "10.1117/12.2649531",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mcv23",
+   "title": "Fear-related psychophysiological patterns are situation and individual dependent",
+   "year": 2023,
+   "id": "10.1037/emo0001265",
+   "link": "https://doi.org/10.1037/emo0001265",
+   "doi": "10.1037/emo0001265",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Mee21",
+   "title": "Validity of electrodermal activity-based measures of sympathetic nervous system activity from a wrist-worn device.",
+   "year": 2021,
+   "id": "10.1016/j.ijpsycho.2021.08.003",
+   "link": "https://doi.org/10.1016/j.ijpsycho.2021.08.003",
+   "doi": "10.1016/j.ijpsycho.2021.08.003",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Men19c",
+   "title": "Stressing the accuracy: Wrist-worn wearable sensor validation over different conditions.",
+   "year": 2019,
+   "id": "10.1111/psyp.13441",
+   "link": "https://doi.org/10.1111/psyp.13441",
+   "doi": "10.1111/psyp.13441",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mer19i",
+   "title": "Sensing is Believing: What People Think Biosensors Can Reveal About Thoughts and Feelings",
+   "year": 2019,
+   "id": "10.1145/3322276.3322286",
+   "link": "https://doi.org/10.1145/3322276.3322286",
+   "doi": "10.1145/3322276.3322286",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Mil20x",
+   "title": "Validating Measures of Electrodermal Activity and Heart Rate Variability Derived From the Empatica E4 Utilized in Research Settings That Involve Interactive Dyadic States",
+   "year": 2020,
+   "id": "10.3389/fnbeh.2020.00148",
+   "link": "https://doi.org/10.3389/fnbeh.2020.00148",
+   "doi": "10.3389/fnbeh.2020.00148",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Mir12c",
+   "title": "Microlight-emitting diode with integrated Fresnel zone plate for contact lens embedded display",
+   "year": 2012,
+   "id": "10.1117/1.JMM.11.3.033010",
+   "link": "https://doi.org/10.1117/1.JMM.11.3.033010",
+   "doi": "10.1117/1.JMM.11.3.033010",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Miy22d",
+   "title": "Improving tactile feedback during push switch operation using intelligible operating sound",
+   "year": 2022,
+   "id": "10.1299/jamdsm.2022jamdsm0053",
+   "link": "https://doi.org/10.1299/jamdsm.2022jamdsm0053",
+   "doi": "10.1299/jamdsm.2022jamdsm0053",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Nas19h",
+   "title": "Flexible Micro-Battery for Powering Smart Contact Lens",
+   "year": 2019,
+   "id": "10.3390/s19092062",
+   "link": "https://doi.org/10.3390/s19092062",
+   "doi": "10.3390/s19092062",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Ng15b",
+   "title": "EMBEDDED POWER ACTIVE CONTACT LENS",
+   "year": 2015,
+   "id": "10.15368/THESES.2015.2",
+   "link": "https://doi.org/10.15368/THESES.2015.2",
+   "doi": "10.15368/THESES.2015.2",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Nie20b",
+   "title": "Impacto del desplazamiento de la montura en lectores de mirada",
+   "year": 2020,
+   "id": "10.3758/s13428-019-01307-0",
+   "link": "https://doi.org/10.3758/s13428-019-01307-0",
+   "doi": "10.3758/s13428-019-01307-0",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Non23",
+   "title": "Effect of color on scratch and mar visibility of polymers",
+   "year": 2023,
+   "id": "10.1002/app.53699",
+   "link": "https://doi.org/10.1002/app.53699",
+   "doi": "10.1002/app.53699",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Nou21b",
+   "title": "Perifoveal retinal augmented reality on contact lenses",
+   "year": 2021,
+   "id": "10.1117/1.OE.60.11.115103",
+   "link": "https://doi.org/10.1117/1.OE.60.11.115103",
+   "doi": "10.1117/1.OE.60.11.115103",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Oak08",
+   "title": "Distracter tasks and the recognition of vibrotactile cues",
+   "year": 2008,
+   "id": "10.1016/j.intcom.2007.11.003",
+   "link": "https://doi.org/10.1016/j.intcom.2007.11.003",
+   "doi": "10.1016/j.intcom.2007.11.003",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Omm24",
+   "title": "Out of The Box, Onto the Screen: OOBE Study of the Xbox Adaptive Controller",
+   "year": 2024,
+   "id": "10.1177/10711813241268579",
+   "link": "https://doi.org/10.1177/10711813241268579",
+   "doi": "10.1177/10711813241268579",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Omm25",
+   "title": "From Package to Play: OOBE of the PlayStation Access Controller",
+   "year": 2025,
+   "id": "10.1177/10711813251367002",
+   "link": "https://doi.org/10.1177/10711813251367002",
+   "doi": "10.1177/10711813251367002",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Oth24",
+   "title": "Instrumented Contact Lens to Detect Gaze Movements Independently of Eye Blinks",
+   "year": 2024,
+   "id": "10.1167/tvst.13.11.12",
+   "link": "https://doi.org/10.1167/tvst.13.11.12",
+   "doi": "10.1167/tvst.13.11.12",
+   "read_as": "full text",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Ott13",
+   "title": "Defining Thumb Reach Envelopes for Handheld Devices",
+   "year": 2013,
+   "id": "10.1177/0018720812470689",
+   "link": "https://doi.org/10.1177/0018720812470689",
+   "doi": "10.1177/0018720812470689",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Pab17",
+   "title": "Comparison between the AC and DC measurement of electrodermal activity.",
+   "year": 2017,
+   "id": "10.1111/psyp.12803",
+   "link": "https://doi.org/10.1111/psyp.12803",
+   "doi": "10.1111/psyp.12803",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Par19d",
+   "title": "Printing of wirelessly rechargeable solid-state supercapacitors for soft, smart contact lenses with continuous operations",
+   "year": 2019,
+   "id": "10.1126/sciadv.aay0764",
+   "link": "https://doi.org/10.1126/sciadv.aay0764",
+   "doi": "10.1126/sciadv.aay0764",
+   "read_as": "full text",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Par24af",
+   "title": "In-depth correlation analysis between tear glucose and blood glucose using a wireless smart contact lens",
+   "year": 2024,
+   "id": "10.1038/s41467-024-47123-9",
+   "link": "https://doi.org/10.1038/s41467-024-47123-9",
+   "doi": "10.1038/s41467-024-47123-9",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Pat13d",
+   "title": "Patient Perspectives of Patient-Controlled Analgesia",
+   "year": 2013,
+   "id": "10.1097/AAP.0b013e318295fd50",
+   "link": "https://doi.org/10.1097/AAP.0b013e318295fd50",
+   "doi": "10.1097/AAP.0b013e318295fd50",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Pay13",
+   "title": "Can you give me a hand? A comparison of hands and feet as optimal anatomical sites for skin conductance recording.",
+   "year": 2013,
+   "id": "10.1111/psyp.12093",
+   "link": "https://doi.org/10.1111/psyp.12093",
+   "doi": "10.1111/psyp.12093",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pay16",
+   "title": "Lapses in skin conductance responding across anatomical sites: Comparison of fingers, feet, forehead, and wrist.",
+   "year": 2016,
+   "id": "10.1111/psyp.12643",
+   "link": "https://doi.org/10.1111/psyp.12643",
+   "doi": "10.1111/psyp.12643",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pee26c",
+   "title": "Validity Assessment of Wrist-Worn Electrodermal Activity Measurement During Relaxation and Acute Stressor Tasks: Comparing the EmbracePlus and Shimmer3 GSR+",
+   "year": 2026,
+   "id": "10.3390/s26216795",
+   "link": "https://doi.org/10.3390/s26216795",
+   "doi": "10.3390/s26216795",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pet96b",
+   "title": "Measurement and analysis of the overnight small package shipping environment",
+   "year": 1996,
+   "id": "10.1520/JTE11442J",
+   "link": "https://doi.org/10.1520/JTE11442J",
+   "doi": "10.1520/JTE11442J",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Phu22",
+   "title": "Can VUI Turn-Taking Entrain User Behaviours?",
+   "year": 2022,
+   "id": "10.1145/3570211.3570215",
+   "link": "https://doi.org/10.1145/3570211.3570215",
+   "doi": "10.1145/3570211.3570215",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Pia22",
+   "title": "Ergonomic Design of Physical Buttons for Flip-type Foldable Phones",
+   "year": 2022,
+   "id": "10.5143/jesk.2022.41.3.251",
+   "link": "https://doi.org/10.5143/jesk.2022.41.3.251",
+   "doi": "10.5143/jesk.2022.41.3.251",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Pie25e",
+   "title": "Dimensioning highly resolved retinal coherent imaging system embeddable in a contact lens.",
+   "year": 2025,
+   "id": "10.1364/oe.562287",
+   "link": "https://doi.org/10.1364/oe.562287",
+   "doi": "10.1364/oe.562287",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Poh10b",
+   "title": "A Wearable Sensor for Unobtrusive, Long-Term Assessment of Electrodermal Activity",
+   "year": 2010,
+   "id": "10.1109/TBME.2009.2038487",
+   "link": "https://doi.org/10.1109/TBME.2009.2038487",
+   "doi": "10.1109/TBME.2009.2038487",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pos17",
+   "title": "Dry carbon/salt adhesive electrodes for recording electrodermal activity",
+   "year": 2017,
+   "id": "10.1016/J.SNA.2017.02.023",
+   "link": "https://doi.org/10.1016/J.SNA.2017.02.023",
+   "doi": "10.1016/J.SNA.2017.02.023",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pou22g",
+   "title": "Flexible and Semi-Transparent Silicon Solar Cells as a Power Supply to Smart Contact Lenses",
+   "year": 2022,
+   "id": "10.1021/acsaelm.2c00665",
+   "link": "https://doi.org/10.1021/acsaelm.2c00665",
+   "doi": "10.1021/acsaelm.2c00665",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Pou24c",
+   "title": "Power Scavenging Microsystem for Smart Contact Lenses.",
+   "year": 2024,
+   "id": "10.1002/smll.202401068",
+   "link": "https://doi.org/10.1002/smll.202401068",
+   "doi": "10.1002/smll.202401068",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Pou26g",
+   "title": "Design and Experimental Validation of a Synchronized Multi-Rate Wireless Sensor Network",
+   "year": 2026,
+   "id": "10.3390/s26216822",
+   "link": "https://doi.org/10.3390/s26216822",
+   "doi": "10.3390/s26216822",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Psi14",
+   "title": "Effect of ambient temperature and attachment method on surface temperature measurements",
+   "year": 2014,
+   "id": "10.1007/s00484-013-0669-4",
+   "link": "https://doi.org/10.1007/s00484-013-0669-4",
+   "doi": "10.1007/s00484-013-0669-4",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Pur20",
+   "title": "Effect of skin tone and activity on the performance of wrist-worn optical beat-to-beat heart rate monitoring",
+   "year": 2020,
+   "id": "10.1109/SENSORS47125.2020.9278523",
+   "link": "https://doi.org/10.1109/SENSORS47125.2020.9278523",
+   "doi": "10.1109/SENSORS47125.2020.9278523",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Qas22",
+   "title": "Influence of ambient temperature on tonic and phasic electrodermal activity components",
+   "year": 2022,
+   "id": "10.1088/1361-6579/ac72f4",
+   "link": "https://doi.org/10.1088/1361-6579/ac72f4",
+   "doi": "10.1088/1361-6579/ac72f4",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Qui20k",
+   "title": "Artificial iris performance for smart contact lens vision correction applications",
+   "year": 2020,
+   "id": "10.1038/s41598-020-71376-1",
+   "link": "https://doi.org/10.1038/s41598-020-71376-1",
+   "doi": "10.1038/s41598-020-71376-1",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Rah24b",
+   "title": "Towards Everyday Physiological Monitoring: A Sock Prototype for Electrodermal Activity Measurements",
+   "year": 2024,
+   "id": "10.23919/SpliTech61897.2024.10612408",
+   "link": "https://doi.org/10.23919/SpliTech61897.2024.10612408",
+   "doi": "10.23919/SpliTech61897.2024.10612408",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Rah98",
+   "title": "Force-travel combinations of push button switches for older populations",
+   "year": 1998,
+   "id": "10.1016/S0003-6870(97",
+   "link": "https://doi.org/10.1016/S0003-6870(97",
+   "doi": "10.1016/S0003-6870(97",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Raj25h",
+   "title": "Gesture and Audio-Haptic Guidance Techniques for Intelligent Voice Interfaces",
+   "year": 2025,
+   "id": "10.1145/3706598.3714310",
+   "link": "https://doi.org/10.1145/3706598.3714310",
+   "doi": "10.1145/3706598.3714310",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Rap25c",
+   "title": "Influence of Head Rotation Speed and Individual Head-Related Transfer Functions on Latency Detection Threshold in Dynamic Binaural Rendering",
+   "year": 2025,
+   "id": "10.17743/jaes.2022.0195",
+   "link": "https://doi.org/10.17743/jaes.2022.0195",
+   "doi": "10.17743/jaes.2022.0195",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Ren14d",
+   "title": "Study of the Effect of Distance and Misalignment between Magnetically Coupled Coils for Wireless Power Transfer in Intraocular Pressure Measurement",
+   "year": 2014,
+   "id": "10.1155/2014/692434",
+   "link": "https://doi.org/10.1155/2014/692434",
+   "doi": "10.1155/2014/692434",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Rob23b",
+   "title": "Contact lens embedded holographic pointer",
+   "year": 2023,
+   "id": "10.1038/s41598-023-33420-8",
+   "link": "https://doi.org/10.1038/s41598-023-33420-8",
+   "doi": "10.1038/s41598-023-33420-8",
+   "read_as": "full text",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Rod19f",
+   "title": "Performance of ASR systems: noise, distance to the device, age and gender",
+   "year": 2019,
+   "id": "10.1145/3335595.3335635",
+   "link": "https://doi.org/10.1145/3335595.3335635",
+   "doi": "10.1145/3335595.3335635",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Roe84",
+   "title": "Feedback and Key Discrimination on Membrane Keypads",
+   "year": 1984,
+   "id": "10.1177/154193128402800318",
+   "link": "https://doi.org/10.1177/154193128402800318",
+   "doi": "10.1177/154193128402800318",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Rom25i",
+   "title": "Feasibility Study of Using Alternating Current Excitation to Obtain Electrodermal Activity with a Wearable System",
+   "year": 2025,
+   "id": "10.3390/s25123603",
+   "link": "https://doi.org/10.3390/s25123603",
+   "doi": "10.3390/s25123603",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Rot26h",
+   "title": "Handheld communication tool for children and youths during dental procedures",
+   "year": 2026,
+   "id": "10.2340/aos.v85.45760",
+   "link": "https://doi.org/10.2340/aos.v85.45760",
+   "doi": "10.2340/aos.v85.45760",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Sal24s",
+   "title": "Safety and usability of an OTC hearing device (2024; leído entero en la v01)",
+   "year": 2024,
+   "id": "10.2196/65142",
+   "link": "https://doi.org/10.2196/65142",
+   "doi": "10.2196/65142",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "San21x",
+   "title": "Holographic contact lens display that provides focusable images for eyes.",
+   "year": 2021,
+   "id": "10.1364/OE.419604",
+   "link": "https://doi.org/10.1364/OE.419604",
+   "doi": "10.1364/OE.419604",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Sce92",
+   "title": "A major effect of recording site on measurement of electrodermal activity.",
+   "year": 1992,
+   "id": "10.1111/J.1469-8986.1992.TB01693.X",
+   "link": "https://doi.org/10.1111/J.1469-8986.1992.TB01693.X",
+   "doi": "10.1111/J.1469-8986.1992.TB01693.X",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Sch15bd",
+   "title": "Precision and Disclosure in Text and Voice Interviews on Smartphones",
+   "year": 2015,
+   "id": "10.1371/journal.pone.0128337",
+   "link": "https://doi.org/10.1371/journal.pone.0128337",
+   "doi": "10.1371/journal.pone.0128337",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Sch23g",
+   "title": "In-Ear-Voice: Towards Milli-Watt Audio Enhancement With Bone-Conduction Microphones for In-Ear Sensing Platforms",
+   "year": 2023,
+   "id": "10.1145/3576842.3582365",
+   "link": "https://doi.org/10.1145/3576842.3582365",
+   "doi": "10.1145/3576842.3582365",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Sha24an",
+   "title": "Efficient Communication and Powering for Smart Contact Lens with Resonant Magneto-Quasistatic Coupling",
+   "year": 2024,
+   "id": "10.48550/arXiv.2406.08220",
+   "link": "https://doi.org/10.48550/arXiv.2406.08220",
+   "doi": "10.48550/arXiv.2406.08220",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Sha26cv",
+   "title": "Efficient communication channel for smart contact lens with resonant magnetoquasistatic coupling",
+   "year": 2026,
+   "id": "10.3389/felec.2025.1704891",
+   "link": "https://doi.org/10.3389/felec.2025.1704891",
+   "doi": "10.3389/felec.2025.1704891",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Shi23r",
+   "title": "Cartilage Conduction Sounds in Cases of Wearing Different Transducers on a Head and Torso Simulator with a Manipulated Ear Pinna Simulator",
+   "year": 2023,
+   "id": "10.3390/audiolres13060078",
+   "link": "https://doi.org/10.3390/audiolres13060078",
+   "doi": "10.3390/audiolres13060078",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Shi24b",
+   "title": "Electrodermal Activity Monitoring With Flexible Dry Electrodes and AC Measurement",
+   "year": 2024,
+   "id": "10.1109/TIM.2024.3476597",
+   "link": "https://doi.org/10.1109/TIM.2024.3476597",
+   "doi": "10.1109/TIM.2024.3476597",
+   "read_as": "",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Shi26ci",
+   "title": "Human and machine readability of laser-engraved markings under accelerated corrosion (2026; sin abstract)",
+   "year": 2026,
+   "id": "10.1016/j.measurement.2026.120503",
+   "link": "https://doi.org/10.1016/j.measurement.2026.120503",
+   "doi": "10.1016/j.measurement.2026.120503",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Sho02",
+   "title": "Item Nonresponse: Distinguishing between Don't Know and Refuse",
+   "year": 2002,
+   "id": "10.1093/IJPOR/14.2.193",
+   "link": "https://doi.org/10.1093/IJPOR/14.2.193",
+   "doi": "10.1093/IJPOR/14.2.193",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Sie18",
+   "title": "Emotion Fingerprints or Emotion Populations? A Meta-Analytic Investigation of Autonomic Features of Emotion Categories",
+   "year": 2018,
+   "id": "10.1037/bul0000128",
+   "link": "https://doi.org/10.1037/bul0000128",
+   "doi": "10.1037/bul0000128",
+   "read_as": "full text",
+   "pieces": [
+    "DERM",
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Sin09c",
+   "title": "Specific Absorption Rate and Current Densities in the Human Eye and Head Induced by the Telemetry Link of an Epiretinal Prosthesis",
+   "year": 2009,
+   "id": "10.1109/TAP.2009.2028498",
+   "link": "https://doi.org/10.1109/TAP.2009.2028498",
+   "doi": "10.1109/TAP.2009.2028498",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Sin12f",
+   "title": "Perceived control in anxious patients: electronic communication system",
+   "year": 2012,
+   "id": "10.4103/0972-0707.92607",
+   "link": "https://doi.org/10.4103/0972-0707.92607",
+   "doi": "10.4103/0972-0707.92607",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ska21b",
+   "title": "Turn-taking in Conversational Systems and Human-Robot Interaction: A Review",
+   "year": 2021,
+   "id": "10.1016/j.csl.2020.101178",
+   "link": "https://doi.org/10.1016/j.csl.2020.101178",
+   "doi": "10.1016/j.csl.2020.101178",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Sme19",
+   "title": "Into the Wild: The Challenges of Physiological Stress Detection in Laboratory and Ambulatory Settings",
+   "year": 2019,
+   "id": "10.1109/JBHI.2018.2883751",
+   "link": "https://doi.org/10.1109/JBHI.2018.2883751",
+   "doi": "10.1109/JBHI.2018.2883751",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Sol26s",
+   "title": "Interaction Onset Strategies for Conversational AI Agents in VR",
+   "year": 2026,
+   "id": "10.1145/3788851.3805005",
+   "link": "https://doi.org/10.1145/3788851.3805005",
+   "doi": "10.1145/3788851.3805005",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Son19h",
+   "title": "Where's My Data? Evaluating Visualizations with Missing Data",
+   "year": 2019,
+   "id": "10.1109/TVCG.2018.2864914",
+   "link": "https://doi.org/10.1109/TVCG.2018.2864914",
+   "doi": "10.1109/TVCG.2018.2864914",
+   "read_as": "abstract only",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Sri24c",
+   "title": "Packaging Design Implications for Senior Consumers' Ease of Access with Respect to Container Closure Openability",
+   "year": 2024,
+   "id": "10.5100/jje.60.1",
+   "link": "https://doi.org/10.5100/jje.60.1",
+   "doi": "10.5100/jje.60.1",
+   "read_as": "full text",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Sta09n",
+   "title": "Intelligibility of bone-conducted speech at different locations",
+   "year": 2009,
+   "id": "10.1177/154193120905301709",
+   "link": "https://doi.org/10.1177/154193120905301709",
+   "doi": "10.1177/154193120905301709",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Ste19aj",
+   "title": "Exposure and Neuronal Excitation by Wireless Power Transfer for Auricular Vagus Nerve Stimulation",
+   "year": 2019,
+   "id": "10.1109/ISMICT.2019.8743928",
+   "link": "https://doi.org/10.1109/ISMICT.2019.8743928",
+   "doi": "10.1109/ISMICT.2019.8743928",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Str24r",
+   "title": "Can Millimeter-Wave Support Interactive Extended Reality Under Rapid Rotational Motion?",
+   "year": 2024,
+   "id": "10.1109/ICCWorkshops59551.2024.10615891",
+   "link": "https://doi.org/10.1109/ICCWorkshops59551.2024.10615891",
+   "doi": "10.1109/ICCWorkshops59551.2024.10615891",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Sur23b",
+   "title": "Hearing Through Bone Conduction Headsets",
+   "year": 2023,
+   "id": "10.1177/23312165231168741",
+   "link": "https://doi.org/10.1177/23312165231168741",
+   "doi": "10.1177/23312165231168741",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Taj18b",
+   "title": "Effect of Pressure on Skin-Electrode Impedance in Wearable Biomedical Measurement Devices",
+   "year": 2018,
+   "id": "10.1109/TIM.2018.2806950",
+   "link": "https://doi.org/10.1109/TIM.2018.2806950",
+   "doi": "10.1109/TIM.2018.2806950",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tak19",
+   "title": "Highly Efficient, Flexible Wireless‐Powered Circuit Printed on a Moist, Soft Contact Lens",
+   "year": 2019,
+   "id": "10.1002/admt.201800671",
+   "link": "https://doi.org/10.1002/admt.201800671",
+   "doi": "10.1002/admt.201800671",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Tar15",
+   "title": "Effects of grip force on skin conductance measured from a handheld device.",
+   "year": 2015,
+   "id": "10.1111/psyp.12237",
+   "link": "https://doi.org/10.1111/psyp.12237",
+   "doi": "10.1111/psyp.12237",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tat02",
+   "title": "Recognition of lavalier microphone speech and whispered speech",
+   "year": 2002,
+   "id": "10.21437/ICSLP.2002-215",
+   "link": "https://doi.org/10.21437/ICSLP.2002-215",
+   "doi": "10.21437/ICSLP.2002-215",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Tay14d",
+   "title": "Considerations for the measurement of core, skin and mean body temperatures.",
+   "year": 2014,
+   "id": "10.1016/j.jtherbio.2014.10.006",
+   "link": "https://doi.org/10.1016/j.jtherbio.2014.10.006",
+   "doi": "10.1016/j.jtherbio.2014.10.006",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tic15",
+   "title": "A Comparision of Three Methods to Increase Scleral Contact Lens On-eye Stability",
+   "year": 2015,
+   "id": "10.1097/ICL.0000000000000145",
+   "link": "https://doi.org/10.1097/ICL.0000000000000145",
+   "doi": "10.1097/ICL.0000000000000145",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Toc26",
+   "title": "Are Augmented Reality systems embeddable in a contact lens?",
+   "year": 2026,
+   "id": "10.1364/optcon.583865",
+   "link": "https://doi.org/10.1364/optcon.583865",
+   "doi": "10.1364/optcon.583865",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Toy10b",
+   "title": "Height of tactile dot and operational performance of cellular phone",
+   "year": 2010,
+   "id": "10.1299/kikaic.76.690",
+   "link": "https://doi.org/10.1299/kikaic.76.690",
+   "doi": "10.1299/kikaic.76.690",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Toy12e",
+   "title": "Input methods and the height of tactile dots on cellular phones",
+   "year": 2012,
+   "id": "10.3951/BIOMECHANISMS.21.103",
+   "link": "https://doi.org/10.3951/BIOMECHANISMS.21.103",
+   "doi": "10.3951/BIOMECHANISMS.21.103",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Toy14",
+   "title": "Discriminabilities of tactile bars and dots",
+   "year": 2014,
+   "id": "10.3951/BIOMECHANISMS.22.105",
+   "link": "https://doi.org/10.3951/BIOMECHANISMS.22.105",
+   "doi": "10.3951/BIOMECHANISMS.22.105",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE",
+    "case"
+   ]
+  },
+  {
+   "key": "Tro10b",
+   "title": "A study on electrode gels for skin conductance measurements",
+   "year": 2010,
+   "id": "10.1088/0967-3334/31/10/008",
+   "link": "https://doi.org/10.1088/0967-3334/31/10/008",
+   "doi": "10.1088/0967-3334/31/10/008",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tro22b",
+   "title": "Current trends and opportunities in the methodology of electrodermal activity measurement",
+   "year": 2022,
+   "id": "10.1088/1361-6579/ac5007",
+   "link": "https://doi.org/10.1088/1361-6579/ac5007",
+   "doi": "10.1088/1361-6579/ac5007",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tsa24",
+   "title": "The Heterogeneous Packaging of A 3 × 3 Mini‐LED Array for Smart Contact Lens Display Applications",
+   "year": 2024,
+   "id": "10.1002/tee.24007",
+   "link": "https://doi.org/10.1002/tee.24007",
+   "doi": "10.1002/tee.24007",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Tsa24f",
+   "title": "A Semi‐Passive Smart Contact Lens with on‐Lens Power Storage Element",
+   "year": 2024,
+   "id": "10.1002/tee.23999",
+   "link": "https://doi.org/10.1002/tee.23999",
+   "doi": "10.1002/tee.23999",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Tsi16",
+   "title": "Delineating the Operational Envelope of Mobile and Conventional EDA Sensing on Key Body Locations",
+   "year": 2016,
+   "id": "10.1145/2858036.2858536",
+   "link": "https://doi.org/10.1145/2858036.2858536",
+   "doi": "10.1145/2858036.2858536",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Tur18e",
+   "title": "Black plastics: linear and circular economies, hazardous additives and marine pollution",
+   "year": 2018,
+   "id": "10.1016/j.envint.2018.04.036",
+   "link": "https://doi.org/10.1016/j.envint.2018.04.036",
+   "doi": "10.1016/j.envint.2018.04.036",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Tur24j",
+   "title": "Comparison of Medical Tape Performance Using Skin Response Quantitative Measurements on Healthy Volunteers",
+   "year": 2024,
+   "id": "10.7759/cureus.56548",
+   "link": "https://doi.org/10.7759/cureus.56548",
+   "doi": "10.7759/cureus.56548",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Vie26b",
+   "title": "Synchronization of Multimodal Physiological Data Streams: State-of-the-Art, Trends, and Future Challenges",
+   "year": 2026,
+   "id": "10.1109/ACCESS.2026.3691002",
+   "link": "https://doi.org/10.1109/ACCESS.2026.3691002",
+   "doi": "10.1109/ACCESS.2026.3691002",
+   "read_as": "full text",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Vin16",
+   "title": "Hypoxic Corneal Changes following Eight Hours of Scleral Contact Lens Wear",
+   "year": 2016,
+   "id": "10.1097/OPX.0000000000000803",
+   "link": "https://doi.org/10.1097/OPX.0000000000000803",
+   "doi": "10.1097/OPX.0000000000000803",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Vos22b",
+   "title": "Generalizable machine learning for stress monitoring from wearable devices: A systematic literature review",
+   "year": 2022,
+   "id": "10.1016/j.ijmedinf.2023.105026",
+   "link": "https://doi.org/10.1016/j.ijmedinf.2023.105026",
+   "doi": "10.1016/j.ijmedinf.2023.105026",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Vuk26",
+   "title": "A Protocol for EDA Signal Stabilization and Validation Using Dry Textile Electrodes on the Upper Arm",
+   "year": 2026,
+   "id": "10.1109/IcETRAN71739.2026.11727880",
+   "link": "https://doi.org/10.1109/IcETRAN71739.2026.11727880",
+   "doi": "10.1109/IcETRAN71739.2026.11727880",
+   "read_as": "abstract only",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Wan22aq",
+   "title": "Effects of Stimulation Position and Frequency Band on Auditory Spatial Perception with Bilateral Bone Conduction",
+   "year": 2022,
+   "id": "10.1177/23312165221097196",
+   "link": "https://doi.org/10.1177/23312165221097196",
+   "doi": "10.1177/23312165221097196",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Wan22ar",
+   "title": "Analysis of the auricles and auricular shape types for ear-related wearables: A study of mainland Chinese sample aged 15–79",
+   "year": 2022,
+   "id": "10.3233/WOR-210799",
+   "link": "https://doi.org/10.3233/WOR-210799",
+   "doi": "10.3233/WOR-210799",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Web25e",
+   "title": "Methods for microsecond accuracy synchronization of Wireless Body Area Networks for biosignal acquisition using Bluetooth Low Energy",
+   "year": 2025,
+   "id": "10.1016/j.measurement.2025.117635",
+   "link": "https://doi.org/10.1016/j.measurement.2025.117635",
+   "doi": "10.1016/j.measurement.2025.117635",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Wei25aa",
+   "title": "Evaluating Mechanisms for Transparency and Control for Smart-Home Sensors",
+   "year": 2025,
+   "id": "10.1145/3729480",
+   "link": "https://doi.org/10.1145/3729480",
+   "doi": "10.1145/3729480",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Wer22d",
+   "title": "Comparison of Transfer Functions of Open Ear Canal Headsets Measured on a Dummy-Head and a Human Head",
+   "year": 2022,
+   "id": "10.61782/fa.2023.0014",
+   "link": "https://doi.org/10.61782/fa.2023.0014",
+   "doi": "10.61782/fa.2023.0014",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Wev11",
+   "title": "Design for volume optimization of packaging for durable goods",
+   "year": 2011,
+   "id": "10.1002/pts.927",
+   "link": "https://doi.org/10.1002/pts.927",
+   "doi": "10.1002/pts.927",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Wey26",
+   "title": "Sensing Bone-Conducted Speech With Earbuds",
+   "year": 2026,
+   "id": "10.17743/jaes.2026.0301",
+   "link": "https://doi.org/10.17743/jaes.2026.0301",
+   "doi": "10.17743/jaes.2026.0301",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Win16f",
+   "title": "Open Versus Closed Hearing-Aid Fittings: A Literature Review of Both Fitting Approaches",
+   "year": 2016,
+   "id": "10.1177/2331216516631741",
+   "link": "https://doi.org/10.1177/2331216516631741",
+   "doi": "10.1177/2331216516631741",
+   "read_as": "full text",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Wit12f",
+   "title": "Caller Response Timing Patterns in Spoken Dialog Systems",
+   "year": 2012,
+   "id": "10.21437/Interspeech.2012-81",
+   "link": "https://doi.org/10.21437/Interspeech.2012-81",
+   "doi": "10.21437/Interspeech.2012-81",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Wu11c",
+   "title": "The effectiveness of various cleaning regimens and current guidelines in contact lens case biofilm removal.",
+   "year": 2011,
+   "id": "10.1167/iovs.10-6785",
+   "link": "https://doi.org/10.1167/iovs.10-6785",
+   "doi": "10.1167/iovs.10-6785",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS",
+    "case"
+   ]
+  },
+  {
+   "key": "Wu18",
+   "title": "Design of retinal-projection-based near-eye display with contact lens.",
+   "year": 2018,
+   "id": "10.1364/OE.26.011553",
+   "link": "https://doi.org/10.1364/OE.26.011553",
+   "doi": "10.1364/OE.26.011553",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "XDF",
+   "title": "XDF 1.0 · Specifications",
+   "year": null,
+   "id": "https://github.com/sccn/xdf/wiki/Specifications",
+   "link": "https://github.com/sccn/xdf/wiki/Specifications",
+   "doi": "",
+   "read_as": "",
+   "pieces": [
+    "RATIO"
+   ]
+  },
+  {
+   "key": "Xia21b",
+   "title": "State-of-the-Art in Smart Contact Lenses for Human–Machine Interaction",
+   "year": 2021,
+   "id": "10.1109/THMS.2022.3224683",
+   "link": "https://doi.org/10.1109/THMS.2022.3224683",
+   "doi": "10.1109/THMS.2022.3224683",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Xu26ad",
+   "title": "Accuracy of Photoplethysmography-Derived Pulse Rate Variability Compared with Electrocardiography-Derived Heart Rate Variability: A Systematic Review and Meta-Analysis",
+   "year": 2026,
+   "id": "10.3390/s26165192",
+   "link": "https://doi.org/10.3390/s26165192",
+   "doi": "10.3390/s26165192",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Yan19t",
+   "title": "Perceptual Tolerance to Motion-To-Photon Latency with Head Movement in Virtual Reality",
+   "year": 2019,
+   "id": "10.1109/PCS48520.2019.8954518",
+   "link": "https://doi.org/10.1109/PCS48520.2019.8954518",
+   "doi": "10.1109/PCS48520.2019.8954518",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Yan22w",
+   "title": "Are You Really Muted? Mute buttons in video conferencing apps, 2022 (preprint)",
+   "year": 2022,
+   "id": "10.48550/arXiv.2204.06128",
+   "link": "https://doi.org/10.48550/arXiv.2204.06128",
+   "doi": "10.48550/arXiv.2204.06128",
+   "read_as": "full text",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Yan24ak",
+   "title": "Modeling and Analysis of the Performance for CIS-Based Bluetooth LE Audio",
+   "year": 2024,
+   "id": "10.1109/JIOT.2024.3452187",
+   "link": "https://doi.org/10.1109/JIOT.2024.3452187",
+   "doi": "10.1109/JIOT.2024.3452187",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Yoo16b",
+   "title": "A Flexible and Wearable Human Stress Monitoring Patch",
+   "year": 2016,
+   "id": "10.1038/srep23468",
+   "link": "https://doi.org/10.1038/srep23468",
+   "doi": "10.1038/srep23468",
+   "read_as": "full text",
+   "pieces": [
+    "DERM"
+   ]
+  },
+  {
+   "key": "Yox19b",
+   "title": "Single portion packaging and the use of user test protocols (ISO 17480 Annex D)",
+   "year": 2019,
+   "id": "10.1080/21551197.2019.1651237",
+   "link": "https://doi.org/10.1080/21551197.2019.1651237",
+   "doi": "10.1080/21551197.2019.1651237",
+   "read_as": "abstract only",
+   "pieces": [
+    "case"
+   ]
+  },
+  {
+   "key": "Zab21c",
+   "title": "Reducing motion to photon latency in multi-focal augmented reality near-eye display",
+   "year": 2021,
+   "id": "10.1117/12.2578144",
+   "link": "https://doi.org/10.1117/12.2578144",
+   "doi": "10.1117/12.2578144",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Zad22b",
+   "title": "Simultaneous Wireless Power Transfer and Data Telemetry Using Dual-Band Smart Contact Lens",
+   "year": 2022,
+   "id": "10.1109/TAP.2021.3125389",
+   "link": "https://doi.org/10.1109/TAP.2021.3125389",
+   "doi": "10.1109/TAP.2021.3125389",
+   "read_as": "abstract only",
+   "pieces": [
+    "LENS",
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Zen22",
+   "title": "Three-Dimensional Transmitting Structure with High Angular-Misalignment Tolerance in Wireless Power Transfer for Visual Implants",
+   "year": 2022,
+   "id": "10.1109/PEAC56338.2022.9959695",
+   "link": "https://doi.org/10.1109/PEAC56338.2022.9959695",
+   "doi": "10.1109/PEAC56338.2022.9959695",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Zha07e",
+   "title": "Earpod: eyes-free menu selection",
+   "year": 2007,
+   "id": "10.1145/1240624.1240836",
+   "link": "https://doi.org/10.1145/1240624.1240836",
+   "doi": "10.1145/1240624.1240836",
+   "read_as": "abstract only",
+   "pieces": [
+    "IPSE"
+   ]
+  },
+  {
+   "key": "Zha12l",
+   "title": "High performance 3-coil wireless power transfer system for the 512-electrode epiretinal prosthesis",
+   "year": 2012,
+   "id": "10.1109/EMBC.2012.6347503",
+   "link": "https://doi.org/10.1109/EMBC.2012.6347503",
+   "doi": "10.1109/EMBC.2012.6347503",
+   "read_as": "abstract only",
+   "pieces": [
+    "PLEXUS"
+   ]
+  },
+  {
+   "key": "Zha22c",
+   "title": "Smart soft contact lenses for continuous 24-hour monitoring of intraocular pressure in glaucoma care",
+   "year": 2022,
+   "id": "10.1038/s41467-022-33254-4",
+   "link": "https://doi.org/10.1038/s41467-022-33254-4",
+   "doi": "10.1038/s41467-022-33254-4",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  },
+  {
+   "key": "Zhu24",
+   "title": "Frequency-encoded eye tracking smart contact lens for human–machine interaction",
+   "year": 2024,
+   "id": "10.1038/s41467-024-47851-y",
+   "link": "https://doi.org/10.1038/s41467-024-47851-y",
+   "doi": "10.1038/s41467-024-47851-y",
+   "read_as": "full text",
+   "pieces": [
+    "LENS"
+   ]
+  }
+ ],
+ "searches": [
+  {
+   "piece": "LENS",
+   "topic": "LENS L1 image formation architectures and ambient light attenuation in contact lens displays",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "LENS",
+   "topic": "LENS L2 wireless power heat RF exposure limits and near-eye companion hardware for electronic contact lenses",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "LENS",
+   "topic": "LENS L3 human wear oxygen fit rotation stability and care storage of contact lenses with embedded electronics",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "PLEXUS",
+   "topic": "PLEXUS P1 near-eye link to an electronic scleral contact lens coil placement eye rotation dropouts and alternatives",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "PLEXUS",
+   "topic": "PLEXUS P2 open-ear sound from behind the ear architectures measured bass leakage localization level and wearing comfort",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "PLEXUS",
+   "topic": "PLEXUS P3 voice pickup behind the ear head tracking latency left-right synchronization skin temperature and co-located transducer interference",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "DERM",
+   "topic": "DERM D1 electrodermal recording site comparison palm fingers wrist forearm and other sites with electrode type size spacing stabilization and drift",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "DERM",
+   "topic": "DERM D2 contact skin temperature sensor error wrist photoplethysmography quality by motion and skin tone and limits of inferring emotion or stress",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "DERM",
+   "topic": "DERM D3 skin adhesive versus band attachment for wearable biosensors reusable module with disposable hydrogel carrier epidermal electronics for electrodermal activity and roadmap to 2035",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "IPSE",
+   "topic": "IPSE I1 microphone control hardware mute power gating push-to-talk tangible privacy indicators and handheld versus head-worn voice pickup",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "IPSE",
+   "topic": "IPSE I2 eyes-free tactile discrimination of handheld controls shape size texture force travel activation errors tactile dot and bar symbols hand size tremor arthritis",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "IPSE",
+   "topic": "IPSE I3 participant-controlled pause and stop under distress in immersive media hold versus toggle stop confirmation panic buttons and withdrawal signals",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "IPSE",
+   "topic": "IPSE I4 conversation without a screen turn-taking with a speaking agent push-to-talk versus open microphone silence versus failure eyes-free choice and text entry",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "RATIO",
+   "topic": "RATIO R1 time alignment across several body-worn wireless sensors with intermittent links measured accuracy drift offline logging and post-hoc synchronization",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "RATIO",
+   "topic": "RATIO R2 returning a person their own physiological and behavioural sensor data what they understand what they over-interpret and what helps",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "case",
+   "topic": "CONTENEDOR C1 first opening of an unfamiliar product package what people look at first what they take out first where they err and putting items back",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "case",
+   "topic": "CONTENEDOR C2 non-prismatic cases and containers volume efficiency transport closure and protection of small optics and electronics",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "case",
+   "topic": "CONTENEDOR C3 opening and closing a container with one hand low strength low vision or tremor twist slide lift and pull forces and tactile guidance",
+   "completed": "2026-12-03"
+  },
+  {
+   "piece": "first proposal (v01)",
+   "topic": "U01 LENS contact lens display integrated system evidence and limits",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01)",
+   "topic": "U02 PLEXUS behind-ear open-ear binaural audio voice capture head tracking",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01)",
+   "topic": "U03 DERM volar wrist electrodermal activity skin temperature patch electrodes adhesives",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01)",
+   "topic": "U04 IPSE tangible handheld conversation control push-to-talk pause eyes-free",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01)",
+   "topic": "U05 host reader wireless power synchronization latency multi-wearable dependencies",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01), reopened for the case",
+   "topic": "U06 case tray packaging optics electronics foam shedding matte black finish lens storage",
+   "completed": "2026-12-02"
+  },
+  {
+   "piece": "first proposal (v01), reopened for the case",
+   "topic": "U07 card instructions small-surface legibility left-right identification unboxing error prevention",
+   "completed": "2026-12-02"
+  }
+ ]
+}

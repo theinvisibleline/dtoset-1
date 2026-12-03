@@ -13,10 +13,16 @@ The set has five instruments and a case:
 | RATIO | how the data come together | [`bibliography/RATIO.csv`](bibliography/RATIO.csv) |
 | Case | how the set is kept and opened | [`bibliography/case.csv`](bibliography/case.csv) |
 
+## Browse
+
+**https://theinvisibleline.github.io/dtoset-1/**: overview by piece, papers by piece and reading, deep searches, glossary. It uses the same interface as the Rarity Funnel source archive.
+
 ## Files
 
 - **`bibliography/`:** one CSV per piece, about 290 papers in all. Each row gives the citation key, title, DOI or URL, a link, and how the paper was read: `full text` or `abstract only`. A blank means the reading was not recorded.
 - **`deep-searches/deep-searches.csv`:** the 25 literature deep searches run for the set, with the piece, the topic and the date.
+- **`data/dtoset.json`:** what the page reads. It is built from the CSV files by `tools/build_data.py`; edit the CSV files and run the script again.
+- **`index.html`, `assets/`:** the page. Licensed typefaces are not hosted here; the page falls back to Helvetica Neue or Arial.
 
 ## Notes
 

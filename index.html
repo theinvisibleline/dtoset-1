@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Research archive of the Deep Time Orientation Set (DTOS I), a speculative design from The Invisible Line. Papers behind each piece and the literature searches that found them.">
+<title>Research archive · DTO Set</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon/dtos-icon.svg">
+<script>try{var t=localStorage.getItem('dtos-sources-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/dtos-sources.css?v=1-20261202">
+<script defer src="assets/dtos-sources.js?v=1-20261202"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#tab=home" aria-label="DTO Set research archive, overview">
+    <img class="appicon" src="assets/icon/dtos-icon.svg" width="28" height="28" alt="">
+    <span class="brand-text"><strong>DTO Set</strong><span class="brand-sep" aria-hidden="true">·</span><span>Research archive</span></span>
+  </a>
+  <div class="top-actions">
+    <button id="theme" class="btn ghost" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg><span id="theme-label">Light</span></button>
+    <a class="btn capsule" href="https://github.com/theinvisibleline/dtoset-1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.4.7-4.1-1.4-4.1-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6a4.7 4.7 0 0 1 1.2-3.2c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .2 3.3a4.7 4.7 0 0 1 1.2 3.2c0 4.6-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.3v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg><span>GitHub</span><span class="sr">(opens in a new tab)</span><span aria-hidden="true" class="arr">↗</span></a>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button id="tab-home" data-tab="home" role="tab" type="button" aria-selected="true" aria-controls="panel-home">Overview</button>
+  <button id="tab-papers" data-tab="papers" role="tab" type="button" aria-selected="false" aria-controls="panel-papers" tabindex="-1">Papers</button>
+  <button id="tab-searches" data-tab="searches" role="tab" type="button" aria-selected="false" aria-controls="panel-searches" tabindex="-1">Deep searches</button>
+  <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1">Glossary</button>
+  <button id="tab-reading" data-tab="reading" role="tab" type="button" aria-selected="false" aria-controls="panel-reading" tabindex="-1">How to read</button>
+  <button id="tab-updates" data-tab="updates" role="tab" type="button" aria-selected="false" aria-controls="panel-updates" tabindex="-1">Updates</button>
+</nav>
+<main id="main" class="wrap" tabindex="-1">
+
+  <section id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+    <div class="head">
+      <h1>Research archive</h1>
+      <p class="lede">The Deep Time Orientation Set (DTO Set) is a fictional object of The Invisible Line, made in the story by the DTOI. Its first generation, DTOS I, has five instruments and a case. This archive lists the real papers behind the design of each piece and the literature searches that found them.</p>
+    </div>
+    <h2 class="h">Pieces</h2>
+    <div class="table-wrap">
+      <table class="doors-table">
+        <thead><tr><th scope="col">Piece</th><th scope="col">What it is for</th><th scope="col">Status</th><th scope="col" class="n">Papers</th><th scope="col" class="n">Read in full</th><th scope="col" class="n">Abstract only</th><th scope="col" class="n">Deep searches</th></tr></thead>
+        <tbody id="pieces-body"></tbody>
+      </table>
+    </div>
+    <p class="actions"><button class="btn primary" type="button" data-go="papers">Browse the papers <span aria-hidden="true">→</span></button></p>
+    <h2 class="h">How reading is recorded</h2>
+    <dl class="defs" id="read-defs"></dl>
+    <p class="note">A paper can inform more than one piece. It is counted once in each piece and once in the whole set, so the counts by piece add up to more than the total.</p>
+    <p class="note">Open to corrections. Every change is recorded on <a class="link" href="https://github.com/theinvisibleline/dtoset-1/commits/main/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.</p>
+  </section>
+
+  <section id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" hidden>
+    <div class="head">
+      <div class="doorbar" role="group" aria-label="Piece" id="piecebar"></div>
+      <h1 id="title">All pieces</h1>
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <div id="bar" class="bar" aria-hidden="true"></div>
+    </div>
+    <div class="layout">
+      <aside class="toc" aria-label="Reading">
+        <p class="label">Reading</p>
+        <label class="sr" for="section-select">Reading</label>
+        <select id="section-select" class="section-select"></select>
+        <nav id="sections"></nav>
+      </aside>
+      <div class="results">
+        <div class="filters">
+          <div class="seg" role="group" aria-label="Order"><button id="ord-key" type="button" aria-pressed="true">By key</button><button id="ord-year" type="button" aria-pressed="false">Newest first</button></div>
+          <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search title, key or DOI" autocomplete="off"></label>
+        </div>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+        <div class="table-wrap"><table class="list"><thead><tr><th scope="col">Paper</th><th scope="col">Piece</th><th scope="col" class="n">Year</th><th scope="col">Read</th></tr></thead><tbody id="grid"></tbody></table></div>
+        <div class="more"><button id="more" class="btn" type="button" hidden>Show more</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel-searches" role="tabpanel" aria-labelledby="tab-searches" hidden>
+    <div class="head"><h1>Deep searches</h1><p class="lede">The literature searches run for the set, by piece. Each one gathered and ranked papers on one question; the papers used are in Papers.</p><p id="s-counts" class="summary"></p></div>
+    <div class="filters"><div id="s-pieces" class="seg" role="group" aria-label="Piece"></div><label class="search"><span class="sr">Search the topics</span><input id="sq" type="search" placeholder="Search a topic" autocomplete="off"></label></div>
+    <p id="s-result" class="result" role="status" aria-live="polite"></p>
+    <div class="table-wrap"><table class="list s-list"><thead><tr><th scope="col">Topic</th><th scope="col">Piece</th><th scope="col" class="n">Completed</th></tr></thead><tbody id="s-grid"></tbody></table></div>
+  </section>
+
+  <section id="panel-glossary" role="tabpanel" aria-labelledby="tab-glossary" hidden>
+    <div class="head"><h1>Glossary</h1><p class="lede">Names and terms used in this archive.</p></div>
+    <div class="filters"><label class="search"><span class="sr">Search the glossary</span><input id="gq" type="search" placeholder="Search a term" autocomplete="off"></label></div>
+    <p id="glossary-count" class="result" role="status" aria-live="polite"></p>
+    <dl id="glossary" class="glossary"></dl>
+  </section>
+
+  <section id="panel-reading" role="tabpanel" aria-labelledby="tab-reading" hidden>
+    <div class="head"><h1>How to read this archive</h1></div>
+    <div class="doc">
+      <h2>A fictional set, real papers</h2><p>The DTO Set does not exist. It is designed as if it could exist in 2035. Each paper here informed a design decision about a piece: its form, where it sits on the body, how it is powered, or what it can and cannot claim to measure.</p>
+      <h2>What a listing does not mean</h2><p>A paper appears because it was used, not because it supports a real device. Several papers are listed because they set a limit the design had to respect.</p>
+      <h2>Reading</h2><dl class="defs" id="read-help"></dl>
+      <h2>Pieces and totals</h2><p>A paper can inform several pieces. It is counted in each of them and once in the set, so the counts are never added.</p>
+      <h2>Deep searches</h2><p>Each piece started from literature searches that gathered and ranked papers on one question. The searches marked “first proposal” come from an earlier stage of the set; two were reopened for the case.</p>
+      <h2>Links</h2><p>Links lead to the original publications. Full texts are not copied here.</p>
+    </div>
+  </section>
+
+  <section id="panel-updates" role="tabpanel" aria-labelledby="tab-updates" hidden>
+    <div class="head"><h1>Updates</h1><p class="lede">The set is still a design in progress. Every change is recorded on GitHub.</p></div>
+    <ol class="log">
+      <li><time datetime="2026-12-02">2 Dec 2026</time><div><h2>Archive interface</h2><p>Overview by piece, papers by piece and reading, deep searches, glossary, and a light and a dark mode.</p></div></li>
+      <li><time datetime="2026-12-02">2 Dec 2026</time><div><h2>First publication</h2><p>282 papers across five instruments and the case, and 25 deep searches.</p></div></li>
+    </ol>
+    <p><a class="link" href="https://github.com/theinvisibleline/dtoset-1/commits/main/" target="_blank" rel="noopener noreferrer">See every change on GitHub ↗</a></p>
+  </section>
+
+  <footer class="foot"><span>DTO Set · Research behind a speculative design from The Invisible Line</span><span>Updated 2 Dec 2026</span></footer>
+</main>
+<dialog id="detail" class="drawer" aria-labelledby="d-title"><div class="d-top"><span id="d-crumb" class="d-crumb"></span><span id="d-pos" class="num"></span><button id="d-close" class="btn ghost" type="button">Close <span aria-hidden="true">×</span></button></div><div id="d-scroll" class="d-scroll"><div id="d-body"></div></div><div class="d-foot"><button id="d-prev" class="btn" type="button"><span aria-hidden="true">←</span> Previous</button><button id="d-next" class="btn" type="button">Next <span aria-hidden="true">→</span></button><button id="d-copy" class="btn ghost" type="button">Copy link</button><span id="d-status" role="status"></span></div></dialog>
+<noscript><p class="noscript">This page needs JavaScript. You can <a href="https://github.com/theinvisibleline/dtoset-1/tree/main/bibliography">browse the bibliography files on GitHub</a>.</p></noscript>
+</body>
+</html>
