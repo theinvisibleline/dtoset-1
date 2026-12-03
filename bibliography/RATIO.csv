@@ -1,0 +1,29 @@
+key,title,doi_or_url,link,read_as
+Ben22k,Designing Reflective Derived Metrics for Fitness Trackers,10.1145/3569475,https://doi.org/10.1145/3569475,full text
+Ber25ag,Why we should stress about stress scores,10.1093/iwc/iwaf036,https://doi.org/10.1093/iwc/iwaf036,abstract only
+BIDS,Brain Imaging Data Structure · Events,https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/events.html,https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/events.html,
+Cac90,Inferring psychological significance from physiological signals,10.1037/0003-066X.45.1.16,https://doi.org/10.1037/0003-066X.45.1.16,
+Car24ai,Developing Requirements for a Standardized System to Return Individual Research Results Back to Study Participants,10.2196/65606,https://doi.org/10.2196/65606,full text
+Data Cards,Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI (Pushkarna y otros),https://arxiv.org/abs/2204.01075,https://arxiv.org/abs/2204.01075,
+Datasheets,Datasheets for Datasets (Gebru y otros),https://arxiv.org/abs/1803.09010,https://arxiv.org/abs/1803.09010,
+Dep25c,Offline Synchronization of Signals From Multiple Wireless Sensors,10.1109/JSEN.2024.3519905,https://doi.org/10.1109/JSEN.2024.3519905,full text
+Dij15,In Sync: The Effect of Physiology Feedback on the Match between Heart Rate and Self-Reported Stress,10.1155/2015/134606,https://doi.org/10.1155/2015/134606,full text
+Dij16,Deceptive visualizations and user bias,10.1145/2968219.2968326,https://doi.org/10.1145/2968219.2968326,
+Eck24,Temporal precision and accuracy of audio-visual stimuli in mixed reality systems,10.1371/journal.pone.0295817,https://doi.org/10.1371/journal.pone.0295817,
+Hol18b,On Being Told How We Feel,10.1145/3264924,https://doi.org/10.1145/3264924,full text
+How16e,Biosignals as Social Cues: Ambiguity and Emotional Interpretation in Social Displays of Skin Conductance,10.1145/2901790.2901850,https://doi.org/10.1145/2901790.2901850,
+How18,Tensions of Data-Driven Reflection: A Case Study of Real-Time Emotional Biosensing,10.1145/3173574.3174005,https://doi.org/10.1145/3173574.3174005,full text
+Ken24d,"Returning individual research results to participants: Values, preferences, and expectations",10.1017/cts.2024.568,https://doi.org/10.1017/cts.2024.568,full text
+Kot24b,The lab streaming layer for synchronized multimodal recording,10.1162/IMAG.a.136,https://doi.org/10.1162/IMAG.a.136,full text
+Lan25q,SharkTooth: A Scalable Real-Time Algorithm for BLE-Based Wireless Body Sensor Networks Synchronization,10.1109/JIOT.2025.3602162,https://doi.org/10.1109/JIOT.2025.3602162,full text
+Leu18,"Measuring the conditioned response: A comparison of pupillometry, skin conductance, and startle electromyography",10.1111/psyp.13283,https://doi.org/10.1111/psyp.13283,
+Li23aw,Application-Layer Time Synchronization and Data Alignment Method for Multichannel Biosignal Sensors Using BLE Protocol,10.3390/s23083954,https://doi.org/10.3390/s23083954,
+LSL,Lab Streaming Layer · Time Synchronization (documentación),https://labstreaminglayer.readthedocs.io/info/time_synchronization.html,https://labstreaminglayer.readthedocs.io/info/time_synchronization.html,
+Mcv23,Fear-related psychophysiological patterns are situation and individual dependent,10.1037/emo0001265,https://doi.org/10.1037/emo0001265,
+Mer19i,Sensing is Believing: What People Think Biosensors Can Reveal About Thoughts and Feelings,10.1145/3322276.3322286,https://doi.org/10.1145/3322276.3322286,full text
+Pou26g,Design and Experimental Validation of a Synchronized Multi-Rate Wireless Sensor Network,10.3390/s26216822,https://doi.org/10.3390/s26216822,full text
+Sie18,Emotion Fingerprints or Emotion Populations? A Meta-Analytic Investigation of Autonomic Features of Emotion Categories,10.1037/bul0000128,https://doi.org/10.1037/bul0000128,full text
+Son19h,Where's My Data? Evaluating Visualizations with Missing Data,10.1109/TVCG.2018.2864914,https://doi.org/10.1109/TVCG.2018.2864914,abstract only
+Vie26b,"Synchronization of Multimodal Physiological Data Streams: State-of-the-Art, Trends, and Future Challenges",10.1109/ACCESS.2026.3691002,https://doi.org/10.1109/ACCESS.2026.3691002,full text
+Web25e,Methods for microsecond accuracy synchronization of Wireless Body Area Networks for biosignal acquisition using Bluetooth Low Energy,10.1016/j.measurement.2025.117635,https://doi.org/10.1016/j.measurement.2025.117635,
+XDF,XDF 1.0 · Specifications,https://github.com/sccn/xdf/wiki/Specifications,https://github.com/sccn/xdf/wiki/Specifications,

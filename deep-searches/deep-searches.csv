@@ -1,0 +1,26 @@
+piece,topic,completed
+LENS,LENS L1 image formation architectures and ambient light attenuation in contact lens displays,2026-12-02
+LENS,LENS L2 wireless power heat RF exposure limits and near-eye companion hardware for electronic contact lenses,2026-12-02
+LENS,LENS L3 human wear oxygen fit rotation stability and care storage of contact lenses with embedded electronics,2026-12-02
+PLEXUS,PLEXUS P1 near-eye link to an electronic scleral contact lens coil placement eye rotation dropouts and alternatives,2026-12-02
+PLEXUS,PLEXUS P2 open-ear sound from behind the ear architectures measured bass leakage localization level and wearing comfort,2026-12-02
+PLEXUS,PLEXUS P3 voice pickup behind the ear head tracking latency left-right synchronization skin temperature and co-located transducer interference,2026-12-02
+DERM,DERM D1 electrodermal recording site comparison palm fingers wrist forearm and other sites with electrode type size spacing stabilization and drift,2026-12-03
+DERM,DERM D2 contact skin temperature sensor error wrist photoplethysmography quality by motion and skin tone and limits of inferring emotion or stress,2026-12-03
+DERM,DERM D3 skin adhesive versus band attachment for wearable biosensors reusable module with disposable hydrogel carrier epidermal electronics for electrodermal activity and roadmap to 2035,2026-12-03
+IPSE,IPSE I1 microphone control hardware mute power gating push-to-talk tangible privacy indicators and handheld versus head-worn voice pickup,2026-12-03
+IPSE,IPSE I2 eyes-free tactile discrimination of handheld controls shape size texture force travel activation errors tactile dot and bar symbols hand size tremor arthritis,2026-12-03
+IPSE,IPSE I3 participant-controlled pause and stop under distress in immersive media hold versus toggle stop confirmation panic buttons and withdrawal signals,2026-12-03
+IPSE,IPSE I4 conversation without a screen turn-taking with a speaking agent push-to-talk versus open microphone silence versus failure eyes-free choice and text entry,2026-12-03
+RATIO,RATIO R1 time alignment across several body-worn wireless sensors with intermittent links measured accuracy drift offline logging and post-hoc synchronization,2026-12-03
+RATIO,RATIO R2 returning a person their own physiological and behavioural sensor data what they understand what they over-interpret and what helps,2026-12-03
+case,CONTENEDOR C1 first opening of an unfamiliar product package what people look at first what they take out first where they err and putting items back,2026-12-03
+case,CONTENEDOR C2 non-prismatic cases and containers volume efficiency transport closure and protection of small optics and electronics,2026-12-03
+case,CONTENEDOR C3 opening and closing a container with one hand low strength low vision or tremor twist slide lift and pull forces and tactile guidance,2026-12-03
+first proposal (v01),U01 LENS contact lens display integrated system evidence and limits,2026-12-02
+first proposal (v01),U02 PLEXUS behind-ear open-ear binaural audio voice capture head tracking,2026-12-02
+first proposal (v01),U03 DERM volar wrist electrodermal activity skin temperature patch electrodes adhesives,2026-12-02
+first proposal (v01),U04 IPSE tangible handheld conversation control push-to-talk pause eyes-free,2026-12-02
+first proposal (v01),U05 host reader wireless power synchronization latency multi-wearable dependencies,2026-12-02
+"first proposal (v01), reopened for the case",U06 case tray packaging optics electronics foam shedding matte black finish lens storage,2026-12-02
+"first proposal (v01), reopened for the case",U07 card instructions small-surface legibility left-right identification unboxing error prevention,2026-12-02

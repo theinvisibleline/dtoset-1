@@ -1,0 +1,29 @@
+# DTOSet 1 · research
+
+The research behind the speculative design of the **Deep Time Orientation Set, generation DTOS I**. The set is a fictional object of *The Invisible Line*, made in the story by the DTOI. The papers are real.
+
+The set has five instruments and a case:
+
+| Piece | What it is for | Bibliography |
+|---|---|---|
+| LENS | the eyes | [`bibliography/LENS.csv`](bibliography/LENS.csv) |
+| PLEXUS | the ears and the head | [`bibliography/PLEXUS.csv`](bibliography/PLEXUS.csv) |
+| DERM | the skin | [`bibliography/DERM.csv`](bibliography/DERM.csv) |
+| IPSE | the hand and the voice | [`bibliography/IPSE.csv`](bibliography/IPSE.csv) |
+| RATIO | how the data come together | [`bibliography/RATIO.csv`](bibliography/RATIO.csv) |
+| Case | how the set is kept and opened | [`bibliography/case.csv`](bibliography/case.csv) |
+
+## Files
+
+- **`bibliography/`:** one CSV per piece, about 290 papers in all. Each row gives the citation key, title, DOI or URL, a link, and how the paper was read: `full text` or `abstract only`. A blank means the reading was not recorded.
+- **`deep-searches/deep-searches.csv`:** the 25 literature deep searches run for the set, with the piece, the topic and the date.
+
+## Notes
+
+- The set is a design proposal in progress. Only the form of LENS is decided.
+- No PDFs are included. Each DOI leads to the publisher's page.
+- A paper appears here because it informed a design decision. That does not mean it supports a real device.
+
+---
+
+*Investigación detrás del diseño especulativo del Deep Time Orientation Set (DTOS I), de The Invisible Line. El set es ficción y los papers son reales.*

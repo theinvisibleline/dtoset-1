@@ -1,0 +1,54 @@
+key,title,doi_or_url,link,read_as
+Aki21b,Maximizing Wireless Power Transfer to Intraocular Implants Under Unconstrained Eye Movements (2021),10.1109/NER49283.2021.9441436,https://doi.org/10.1109/NER49283.2021.9441436,abstract only
+Aus25b,Sound Localization with Hearables in Transparency Mode (2025),10.3390/audiolres15030048,https://doi.org/10.3390/audiolres15030048,full text
+Bae24c,Characterization and modeling of the internal vibrations of a balanced armature receiver (2024),10.1051/aacus/2024004,https://doi.org/10.1051/aacus/2024004,abstract only
+Cha13z,A Link Loss Model for the On-Body Propagation Channel for Binaural Hearing Aids (2013),10.1109/TAP.2013.2283270,https://doi.org/10.1109/TAP.2013.2283270,full text
+Cha22ap,ClearBuds: wireless binaural earbuds for learning-based speech enhancement (2022),10.1145/3498361.3538933,https://doi.org/10.1145/3498361.3538933,full text
+Chi14f,Surveying the comfort perception of the ergonomic design of bluetooth earphones (2014),10.3233/WOR-131723,https://doi.org/10.3233/WOR-131723,abstract only
+Chi26y,Designing an Open-Back Enclosure to Mitigate Sound Leakage for Open-Ear Headphones (2026),10.1109/ACCESS.2025.3648340,https://doi.org/10.1109/ACCESS.2025.3648340,full text
+Den19k,On the limitations of sound localization with hearing devices. (2019),10.1121/1.5126521,https://doi.org/10.1121/1.5126521,abstract only
+Dog26d,Physics-based design space analysis for inductive wireless power transfer in cochlear implants (2026),10.1038/s41598-026-69074-5,https://doi.org/10.1038/s41598-026-69074-5,full text
+Fer19q,Head Motion Tracking Through in-Ear Wearables (2019),10.1145/3345615.3361131,https://doi.org/10.1145/3345615.3361131,full text
+Fer21p,Enabling In-Ear Magnetic Sensing: Automatic and User Transparent Magnetometer Calibration (2021),10.1109/PERCOM50583.2021.9439112,https://doi.org/10.1109/PERCOM50583.2021.9439112,abstract only
+Fot11b,Wireless Power Transfer in Loosely Coupled Links: Coil Misalignment Model (2011),10.1109/TMAG.2010.2093534,https://doi.org/10.1109/TMAG.2010.2093534,abstract only
+Fu20c,A systematic review on ear anthropometry and its industrial design applications (2020),10.1002/hfm.20832,https://doi.org/10.1002/hfm.20832,full text
+Gri22k,Human Head Yaw Estimation Based on Two 3-Axis Accelerometers (2022),10.1109/JSEN.2022.3185712,https://doi.org/10.1109/JSEN.2022.3185712,full text
+He23j,Towards Bone-Conducted Vibration Speech Enhancement on Head-Mounted Wearables (2023),10.1145/3581791.3596832,https://doi.org/10.1145/3581791.3596832,abstract only
+Hir13b,Numerical analysis of specific absorption rate in the human head due to a 13.56 MHz RFID-based intra-ocular pressure measurement system (2013),10.1088/0031-9155/58/18/N267,https://doi.org/10.1088/0031-9155/58/18/N267,abstract only
+Hon12b,"Lightweight, low-cost, side-mounted mobile eye tracking system (2012)",10.1109/WNYIPW.2012.6466645,https://doi.org/10.1109/WNYIPW.2012.6466645,abstract only
+Hor26j,An integrated experimental-computational electromagnetic-thermal framework for predicting bioheat response of the human head to wearable wireless devices. (2026),10.1016/j.jtherbio.2026.104570,https://doi.org/10.1016/j.jtherbio.2026.104570,abstract only
+Jeo23e,Slim and robust eye tracker on eyeglass temples with NIR patterned mirrors. (2023),10.1364/oe.505530,https://doi.org/10.1364/oe.505530,abstract only
+Kar23m,"A High-Performance, Low Power Research Hearing Aid featuring a High-Level Programmable Custom 22nm FDSOI SoC (2023)",10.1109/EMBC40787.2023.10340206,https://doi.org/10.1109/EMBC40787.2023.10340206,full text
+Kha20h,A laser emitting contact lens for eye tracking (2020),10.1038/s41598-020-71233-1,https://doi.org/10.1038/s41598-020-71233-1,full text
+Kim15o,"Eyeglasses-powered, contact lens-like platform with high power transfer efficiency (2015)",10.1007/s10544-015-9979-0,https://doi.org/10.1007/s10544-015-9979-0,abstract only
+Kon14c,Comparison of Output Devices for Augmented Audio Reality (2014),10.1587/TRANSINF.E97.D.2114,https://doi.org/10.1587/TRANSINF.E97.D.2114,full text
+Lan07i,"Real-ear measurement verification for open, non-occluding hearing instruments (2007)",10.1080/14992020601083313,https://doi.org/10.1080/14992020601083313,abstract only
+Lee18af,Anthropometric analysis of 3D ear scans of Koreans and Caucasians for ear product design (2018),10.1080/00140139.2018.1493150,https://doi.org/10.1080/00140139.2018.1493150,abstract only
+Lop24m,Noise-Robust Hearing Aid Voice Control (2024),10.1109/LSP.2024.3512377,https://doi.org/10.1109/LSP.2024.3512377,full text
+Ma20f,Enhanced Inductive Link Using Perpendicular Transmitting Coils in Wireless Power Transfer for Visual Implants (2020),10.1109/IPEMC-ECCEAsia48364.2020.9367955,https://doi.org/10.1109/IPEMC-ECCEAsia48364.2020.9367955,abstract only
+Mas22n,Multipurpose Bio-Monitored Integrated Circuit in a Contact Lens Eye-Tracker (2022),10.3390/s22020595,https://doi.org/10.3390/s22020595,full text
+Ng15b,EMBEDDED POWER ACTIVE CONTACT LENS (2015),10.15368/THESES.2015.2,https://doi.org/10.15368/THESES.2015.2,full text
+Oth24,Instrumented Contact Lens to Detect Gaze Movements Independently of Eye Blinks (2024),10.1167/tvst.13.11.12,https://doi.org/10.1167/tvst.13.11.12,full text
+Par19d,"Printing of wirelessly rechargeable solid-state supercapacitors for soft, smart contact lenses with continuous operations (2019)",10.1126/sciadv.aay0764,https://doi.org/10.1126/sciadv.aay0764,full text
+Rap25c,Influence of Head Rotation Speed and Individual Head-Related Transfer Functions on Latency Detection Threshold in Dynamic Binaural Rendering (2025),10.17743/jaes.2022.0195,https://doi.org/10.17743/jaes.2022.0195,abstract only
+Ren14d,Study of the Effect of Distance and Misalignment between Magnetically Coupled Coils for Wireless Power Transfer in Intraocular Pressure Measurement (2014),10.1155/2014/692434,https://doi.org/10.1155/2014/692434,full text
+Rob23b,Contact lens embedded holographic pointer (2023),10.1038/s41598-023-33420-8,https://doi.org/10.1038/s41598-023-33420-8,full text
+Sch23g,In-Ear-Voice: Towards Milli-Watt Audio Enhancement With Bone-Conduction Microphones for In-Ear Sensing Platforms (2023),10.1145/3576842.3582365,https://doi.org/10.1145/3576842.3582365,full text
+Sha26cv,Efficient communication channel for smart contact lens with resonant magnetoquasistatic coupling (2026),10.3389/felec.2025.1704891,https://doi.org/10.3389/felec.2025.1704891,full text
+Shi23r,Cartilage Conduction Sounds in Cases of Wearing Different Transducers on a Head and Torso Simulator with a Manipulated Ear Pinna Simulator (2023),10.3390/audiolres13060078,https://doi.org/10.3390/audiolres13060078,full text
+Sin09c,Specific Absorption Rate and Current Densities in the Human Eye and Head Induced by the Telemetry Link of an Epiretinal Prosthesis (2009),10.1109/TAP.2009.2028498,https://doi.org/10.1109/TAP.2009.2028498,abstract only
+Ste19aj,Exposure and Neuronal Excitation by Wireless Power Transfer for Auricular Vagus Nerve Stimulation (2019),10.1109/ISMICT.2019.8743928,https://doi.org/10.1109/ISMICT.2019.8743928,full text
+Str24r,Can Millimeter-Wave Support Interactive Extended Reality Under Rapid Rotational Motion? (2024),10.1109/ICCWorkshops59551.2024.10615891,https://doi.org/10.1109/ICCWorkshops59551.2024.10615891,full text
+Sur23b,Hearing Through Bone Conduction Headsets (2023),10.1177/23312165231168741,https://doi.org/10.1177/23312165231168741,full text
+Tak19,"Highly Efficient, Flexible Wireless‐Powered Circuit Printed on a Moist, Soft Contact Lens (2019)",10.1002/admt.201800671,https://doi.org/10.1002/admt.201800671,abstract only
+Wan22aq,Effects of Stimulation Position and Frequency Band on Auditory Spatial Perception with Bilateral Bone Conduction (2022),10.1177/23312165221097196,https://doi.org/10.1177/23312165221097196,full text
+Wan22ar,Analysis of the auricles and auricular shape types for ear-related wearables: A study of mainland Chinese sample aged 15–79 (2022),10.3233/WOR-210799,https://doi.org/10.3233/WOR-210799,abstract only
+Wer22d,Comparison of Transfer Functions of Open Ear Canal Headsets Measured on a Dummy-Head and a Human Head (2022),10.61782/fa.2023.0014,https://doi.org/10.61782/fa.2023.0014,full text
+Wey26,Sensing Bone-Conducted Speech With Earbuds (2026),10.17743/jaes.2026.0301,https://doi.org/10.17743/jaes.2026.0301,full text
+Win16f,Open Versus Closed Hearing-Aid Fittings: A Literature Review of Both Fitting Approaches (2016),10.1177/2331216516631741,https://doi.org/10.1177/2331216516631741,full text
+Yan19t,Perceptual Tolerance to Motion-To-Photon Latency with Head Movement in Virtual Reality (2019),10.1109/PCS48520.2019.8954518,https://doi.org/10.1109/PCS48520.2019.8954518,abstract only
+Yan24ak,Modeling and Analysis of the Performance for CIS-Based Bluetooth LE Audio (2024),10.1109/JIOT.2024.3452187,https://doi.org/10.1109/JIOT.2024.3452187,abstract only
+Zab21c,Reducing motion to photon latency in multi-focal augmented reality near-eye display (2021),10.1117/12.2578144,https://doi.org/10.1117/12.2578144,abstract only
+Zad22b,Simultaneous Wireless Power Transfer and Data Telemetry Using Dual-Band Smart Contact Lens (2022),10.1109/TAP.2021.3125389,https://doi.org/10.1109/TAP.2021.3125389,abstract only
+Zen22,Three-Dimensional Transmitting Structure with High Angular-Misalignment Tolerance in Wireless Power Transfer for Visual Implants (2022),10.1109/PEAC56338.2022.9959695,https://doi.org/10.1109/PEAC56338.2022.9959695,abstract only
+Zha12l,High performance 3-coil wireless power transfer system for the 512-electrode epiretinal prosthesis (2012),10.1109/EMBC.2012.6347503,https://doi.org/10.1109/EMBC.2012.6347503,abstract only
