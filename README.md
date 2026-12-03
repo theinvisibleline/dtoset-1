@@ -26,9 +26,13 @@ The set has five instruments and a case:
 
 ## Notes
 
-- The set is a design proposal in progress. Only the form of LENS is decided.
+- Version: **DTOS I · v0.1 · Concept**. The set is a design proposal in progress. Only the form of LENS is decided.
 - No PDFs are included. Each DOI leads to the publisher's page.
 - A paper appears here because it informed a design decision. That does not mean it supports a real device.
+
+## Rights
+
+© 2026 Ars Cosmica. All rights reserved. No license is granted; see [`LICENSE`](LICENSE). The listed papers belong to their authors and publishers.
 
 ---
 
