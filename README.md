@@ -26,7 +26,7 @@ The set has five instruments and a case:
 
 ## Notes
 
-- Version: **DTOS I · v0.1 · Concept**. The set is a design proposal in progress. Only the form of LENS is decided.
+- Version: **DTOS I · v0.1 · Concept · r01**. The set is a design proposal in progress (first iteration of the concept), not a working unit.
 - No PDFs are included. Each DOI leads to the publisher's page.
 - A paper appears here because it informed a design decision. That does not mean it supports a real device.
 
